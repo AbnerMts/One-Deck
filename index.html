@@ -1,0 +1,2689 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="fieltro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a2018">
+<meta name="color-scheme" content="light dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="One Deck">
+<title>One Deck</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-48.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+@font-face{font-family:'Archivo Black';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/archivo-black-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/archivo-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/archivo-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Archivo';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/archivo-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/barlow-condensed-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/barlow-condensed-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/barlow-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/barlow-latin-500-normal.woff2') format('woff2');}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/barlow-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/barlow-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Chakra Petch';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/chakra-petch-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Chakra Petch';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/chakra-petch-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/fredoka-latin-500-normal.woff2') format('woff2');}
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/fredoka-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/fredoka-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/ibm-plex-mono-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/ibm-plex-mono-latin-500-normal.woff2') format('woff2');}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/ibm-plex-mono-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/ibm-plex-mono-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Karla';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/karla-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Karla';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/karla-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Karla';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/karla-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Libre Baskerville';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/libre-baskerville-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Libre Baskerville';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/libre-baskerville-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:400;font-display:swap;src:url('fonts/newsreader-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/newsreader-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/newsreader-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/newsreader-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/nunito-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/nunito-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/nunito-latin-700-normal.woff2') format('woff2');}
+/* =============================================================
+   TEMAS — cada tema define colores, forma (radios, bordes, sombras)
+   y tipografías. Para crear otro tema, copia un bloque y cambia los
+   valores; luego regístralo en THEMES (JS) y en STRINGS.
+   ============================================================= */
+
+/* --- Fieltro: mesa de juego, verde oscuro y latón ------------------ */
+:root, [data-theme="fieltro"]{
+  color-scheme:dark;
+  --bg:#0e2a20; --surface:#143626; --surface2:#1c4634; --ink:#f1ead6; --muted:#a5bdae;
+  --line:rgba(241,234,214,.16);
+  --accent:#e0b04f; --accent-ink:#241a05; --accent-text:#e6b957; --accent-soft:rgba(224,176,79,.14);
+  --red:#f08a7c; --black:#f1ead6; --good:#7fcf9b; --warn:#e0b04f;
+  --bar-bg:#0a2018; --sys:#0a2018; --bar-rule:1px solid rgba(241,234,214,.10);
+  --radius:14px; --radius-sm:10px; --chip-r:999px; --bw:1px;
+  --card-bg:#17392a; --card-border:1px solid rgba(241,234,214,.18); --card-shadow:0 14px 34px rgba(0,0,0,.38);
+  --row-gap:0px; --row-mx:0px; --row-bg:transparent; --row-radius:0px; --row-shadow:none;
+  --row-border:0 solid transparent; --row-rule:1px solid var(--line);
+  --f-head:"Libre Baskerville", Georgia, "Times New Roman", serif;
+  --f-body:"Karla", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-meta:"Karla", system-ui, sans-serif;
+  --head-w:700; --head-tt:none; --head-ls:0; --meta-tt:none; --meta-ls:0; --meta-w:600;
+  --btn-shadow:none; --press:translateY(0);
+}
+
+/* --- Papel: impreso, tinta negra y un sello rojo ------------------- */
+[data-theme="papel"]{
+  color-scheme:light;
+  --bg:#f2eee3; --surface:#faf7ef; --surface2:#e9e3d3; --ink:#1c1a16; --muted:#665f51;
+  --line:rgba(28,26,22,.24);
+  --accent:#b3261e; --accent-ink:#fff6ee; --accent-text:#a8221a; --accent-soft:rgba(179,38,30,.09);
+  --red:#b3261e; --black:#1c1a16; --good:#2f6b3c; --warn:#9a6a00;
+  --bar-bg:#f2eee3; --sys:#f2eee3; --bar-rule:1.5px solid #1c1a16;
+  --radius:2px; --radius-sm:2px; --chip-r:2px; --bw:1px;
+  --card-bg:#faf7ef; --card-border:1.5px solid #1c1a16; --card-shadow:none;
+  --row-gap:0px; --row-mx:0px; --row-bg:transparent; --row-radius:0px; --row-shadow:none;
+  --row-border:0 solid transparent; --row-rule:1px solid rgba(28,26,22,.24);
+  --f-head:"Newsreader", Georgia, "Times New Roman", serif;
+  --f-body:"Newsreader", Georgia, "Times New Roman", serif;
+  --f-meta:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --head-w:600; --head-tt:none; --head-ls:0; --meta-tt:uppercase; --meta-ls:.04em; --meta-w:500;
+  --btn-shadow:none;
+}
+
+/* --- Medianoche: negro puro, azul hielo, tipografía condensada ----- */
+[data-theme="medianoche"]{
+  color-scheme:dark;
+  --bg:#000000; --surface:#0d1117; --surface2:#171d26; --ink:#e8edf3; --muted:#8c99a8;
+  --line:#242c37;
+  --accent:#4cc2ff; --accent-ink:#00131f; --accent-text:#59c8ff; --accent-soft:rgba(76,194,255,.12);
+  --red:#ff7a7a; --black:#e8edf3; --good:#5fd38d; --warn:#ffc857;
+  --bar-bg:#000000; --sys:#000000; --bar-rule:1px solid #1d242d;
+  --radius:10px; --radius-sm:8px; --chip-r:8px; --bw:1px;
+  --card-bg:#0d1117; --card-border:1px solid #242c37; --card-shadow:none;
+  --row-gap:0px; --row-mx:0px; --row-bg:transparent; --row-radius:0px; --row-shadow:none;
+  --row-border:0 solid transparent; --row-rule:1px solid #1d242d;
+  --f-head:"Barlow Condensed", "Arial Narrow", sans-serif;
+  --f-body:"Barlow", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-meta:"Barlow", system-ui, sans-serif;
+  --head-w:700; --head-tt:uppercase; --head-ls:.03em; --meta-tt:none; --meta-ls:.01em; --meta-w:600;
+  --btn-shadow:none;
+}
+
+/* --- Terracota: arcilla cálida, formas blandas y redondeadas ------- */
+[data-theme="terracota"]{
+  color-scheme:light;
+  --bg:#f4e4d2; --surface:#fff7ee; --surface2:#ecd3b9; --ink:#3b2417; --muted:#76563f;
+  --line:rgba(59,36,23,.16);
+  --accent:#bb4c2a; --accent-ink:#fff6ee; --accent-text:#b04325; --accent-soft:rgba(196,83,47,.14);
+  --red:#b83a1f; --black:#3b2417; --good:#2f7064; --warn:#a86a00;
+  --bar-bg:#f4e4d2; --sys:#f4e4d2; --bar-rule:0 solid transparent;
+  --radius:22px; --radius-sm:14px; --chip-r:999px; --bw:0px;
+  --card-bg:#fff7ee; --card-border:0 solid transparent; --card-shadow:0 3px 0 rgba(59,36,23,.14), 0 14px 26px rgba(59,36,23,.12);
+  --row-gap:10px; --row-mx:14px; --row-bg:#fff7ee; --row-radius:22px; --row-shadow:0 2px 0 rgba(59,36,23,.12), 0 8px 16px rgba(59,36,23,.07);
+  --row-border:0 solid transparent; --row-rule:0 solid transparent;
+  --f-head:"Fredoka", "Trebuchet MS", system-ui, sans-serif;
+  --f-body:"Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-meta:"Nunito", system-ui, sans-serif;
+  --head-w:600; --head-tt:none; --head-ls:0; --meta-tt:none; --meta-ls:0; --meta-w:700;
+  --btn-shadow:0 3px 0 rgba(59,36,23,.22);
+}
+
+/* --- Neón: noche violeta, rosa eléctrico y cian, bordes duros ------ */
+[data-theme="neon"]{
+  color-scheme:dark;
+  --bg:#130a26; --surface:#1d1040; --surface2:#2a1a5a; --ink:#f3e9ff; --muted:#b2a3d8;
+  --line:#41297f;
+  --accent:#ff3d9a; --accent-ink:#1a0010; --accent-text:#ff6bb4; --accent-soft:rgba(255,61,154,.16);
+  --red:#ff6b86; --black:#f3e9ff; --good:#26e6d4; --warn:#ffd23f;
+  --bar-bg:#0d0720; --sys:#0d0720; --bar-rule:1.5px solid #26e6d4;
+  --radius:4px; --radius-sm:3px; --chip-r:3px; --bw:1.5px;
+  --card-bg:#1d1040; --card-border:1.5px solid #26e6d4; --card-shadow:5px 5px 0 #ff3d9a;
+  --row-gap:10px; --row-mx:14px; --row-bg:#1d1040; --row-radius:4px; --row-shadow:3px 3px 0 #41297f;
+  --row-border:1.5px solid #41297f; --row-rule:1.5px solid #41297f;
+  --f-head:"Chakra Petch", "Arial Narrow", sans-serif;
+  --f-body:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --f-meta:"IBM Plex Mono", ui-monospace, monospace;
+  --head-w:700; --head-tt:uppercase; --head-ls:.04em; --meta-tt:none; --meta-ls:0; --meta-w:500;
+  --btn-shadow:3px 3px 0 #26e6d4;
+}
+
+/* --- Brutal: crema, negro grueso y sombras duras (cartel) ---------- */
+[data-theme="brutal"]{
+  color-scheme:light;
+  --bg:#fff1c9; --surface:#ffffff; --surface2:#ffd84d; --ink:#0a0a0a; --muted:#47443a;
+  --line:#0a0a0a;
+  --accent:#ff5a36; --accent-ink:#0a0a0a; --accent-text:#b82e0d; --accent-soft:#ffd2c7;
+  --red:#d62828; --black:#0a0a0a; --good:#0a7a3d; --warn:#8a5a00;
+  --bar-bg:#fff1c9; --sys:#fff1c9; --bar-rule:2.5px solid #0a0a0a;
+  --radius:0px; --radius-sm:0px; --chip-r:0px; --bw:2.5px;
+  --card-bg:#ffffff; --card-border:2.5px solid #0a0a0a; --card-shadow:6px 6px 0 #0a0a0a;
+  --row-gap:12px; --row-mx:14px; --row-bg:#ffffff; --row-radius:0px; --row-shadow:4px 4px 0 #0a0a0a;
+  --row-border:2.5px solid #0a0a0a; --row-rule:2.5px solid #0a0a0a;
+  --f-head:"Archivo Black", Impact, "Arial Black", sans-serif;
+  --f-body:"Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-meta:"Archivo", system-ui, sans-serif;
+  --head-w:400; --head-tt:none; --head-ls:-.01em; --meta-tt:none; --meta-ls:0; --meta-w:600;
+  --btn-shadow:3px 3px 0 #0a0a0a;
+}
+
+/* =============================================================
+   BASE
+   ============================================================= */
+*{ box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+[hidden]{ display:none !important; }
+html,body{ height:100%; margin:0; }
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:var(--f-body); font-size:16px; line-height:1.45;
+  overflow:hidden; overscroll-behavior:none; touch-action:manipulation;
+  -webkit-text-size-adjust:100%; text-size-adjust:100%;
+  -webkit-user-select:none; user-select:none;
+}
+input, textarea{ -webkit-user-select:text; user-select:text; }
+button{ font:inherit; color:inherit; background:none; border:0; padding:0; cursor:pointer; }
+h1,h2,h3,p,ul,ol,dl,dd{ margin:0; padding:0; }
+:focus-visible{ outline:2px solid var(--accent-text); outline-offset:2px; }
+
+.ic{ width:22px; height:22px; flex:none; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.ic.sm{ width:16px; height:16px; }
+.hfont{ font-family:var(--f-head); font-weight:var(--head-w); text-transform:var(--head-tt); letter-spacing:var(--head-ls); }
+
+#app{ display:flex; flex-direction:column; height:100%; }
+.content{ position:relative; flex:1; min-height:0; }
+.screen{ position:absolute; inset:0; overflow-y:auto; overflow-x:hidden; -webkit-overflow-scrolling:touch; }
+.screen.detail{ z-index:5; background:var(--bg); }
+
+/* --- barra superior --- */
+.appbar{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:calc(8px + env(safe-area-inset-top, 0px)) 8px 8px 14px;
+  background:var(--bar-bg); border-bottom:var(--bar-rule);
+}
+.brand{ display:flex; align-items:center; gap:10px; padding:4px 8px 4px 0; color:var(--ink); }
+.logo{ width:32px; height:32px; color:var(--ink); }
+.wordmark{ font-family:var(--f-head); font-weight:var(--head-w); text-transform:var(--head-tt); letter-spacing:var(--head-ls); font-size:21px; line-height:1; }
+.icon-btn{ width:44px; height:44px; display:grid; place-items:center; color:var(--ink); border-radius:var(--radius-sm); }
+.icon-btn.small{ width:36px; height:36px; }
+.icon-btn:active{ background:var(--surface2); }
+
+/* --- barra inferior --- */
+.tabbar{
+  display:grid; grid-template-columns:repeat(4,1fr);
+  background:var(--bar-bg); border-top:var(--bar-rule);
+  padding-bottom:env(safe-area-inset-bottom, 0px);
+}
+.tab{
+  position:relative; display:flex; flex-direction:column; align-items:center; gap:3px;
+  padding:9px 4px 8px; color:var(--muted);
+  font-family:var(--f-meta); font-size:11.5px; font-weight:var(--meta-w); text-transform:var(--meta-tt); letter-spacing:var(--meta-ls);
+}
+.tab[aria-current="page"]{ color:var(--accent-text); }
+.tab[aria-current="page"]::before{
+  content:""; position:absolute; top:-1px; left:22%; right:22%; height:3px; background:var(--accent);
+}
+
+/* --- botones --- */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  min-height:46px; padding:0 18px; border-radius:var(--radius-sm);
+  border:var(--bw) solid var(--line); background:transparent; color:var(--ink);
+  font-weight:700; font-family:var(--f-body); box-shadow:var(--btn-shadow);
+}
+.btn.primary{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+[data-theme="brutal"] .btn.primary, [data-theme="neon"] .btn.primary{ border-color:var(--ink); }
+[data-theme="neon"] .btn.primary{ border-color:#26e6d4; }
+.btn.danger{ color:var(--red); }
+.btn.block{ width:100%; }
+.btn:active{ transform:translate(1px,1px); }
+.btn.text{ min-height:36px; padding:0 8px; border:0; box-shadow:none; color:var(--accent-text); }
+
+.chip{
+  display:inline-flex; align-items:center; gap:6px; min-height:34px; padding:0 13px;
+  border:var(--bw) solid var(--line); border-radius:var(--chip-r);
+  background:transparent; color:var(--ink); font-size:14px; font-weight:600;
+}
+[data-theme="terracota"] .chip{ border:2px solid var(--line); }
+.chip[aria-pressed="true"]{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+[data-theme="brutal"] .chip[aria-pressed="true"]{ border-color:var(--ink); }
+
+/* --- filtros --- */
+.filters{ padding:2px 16px 10px; background:var(--surface); border-bottom:var(--bar-rule); }
+[data-theme="terracota"] .filters{ border-bottom:0; margin:0 0 4px; }
+.f-head{ display:flex; align-items:center; gap:10px; width:100%; min-height:42px; text-align:left; }
+.f-title{ display:flex; align-items:center; gap:8px; font-weight:700; }
+.f-sum{ margin-left:auto; color:var(--muted); font-size:13.5px; text-align:right; }
+.f-caret{ transition:transform .18s; }
+.filters.closed .f-caret{ transform:rotate(-90deg); }
+.f-body{ display:grid; gap:10px; padding-top:2px; }
+.filters.closed .f-body{ display:none; }
+.f-pickers{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.picker{
+  display:flex; align-items:center; gap:8px; min-width:0; min-height:48px; padding:0 12px; text-align:left;
+  border:var(--bw) solid var(--line); border-radius:var(--radius-sm); background:var(--bg); color:var(--ink);
+  font-weight:700; font-size:15px;
+}
+[data-theme="terracota"] .picker{ border:2px solid var(--line); }
+.picker .ic{ color:var(--muted); }
+.picker .pk-text{ flex:1; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.picker.on{ border-color:var(--accent); }
+.picker.on .ic:first-child, .picker.on .pk-text{ color:var(--accent-text); }
+.picker:active{ background:var(--surface2); }
+@media (max-width:380px){
+  /* Pantallas angostas: sin el icono inicial para que "Sin límite" y "10 jugadores" quepan enteros, también con fuentes anchas. */
+  .picker{ gap:6px; padding:0 10px; }
+  .picker .ic:first-child{ display:none; }
+}
+.chips{ display:flex; flex-wrap:wrap; gap:8px; }
+.chips .chip{ white-space:nowrap; }
+.opt-grid{ display:grid; gap:8px; }
+.opt-grid.c5{ grid-template-columns:repeat(5, minmax(0, 1fr)); }
+.opt-grid.c3{ grid-template-columns:repeat(3, minmax(0, 1fr)); }
+.opt{
+  min-height:50px; display:grid; place-items:center; padding:0 4px; font-weight:700; font-size:16px; font-variant-numeric:tabular-nums;
+  border:var(--bw) solid var(--line); border-radius:var(--radius-sm); background:var(--bg); white-space:nowrap;
+}
+[data-theme="terracota"] .opt{ border:2px solid var(--line); }
+.opt:first-child{ grid-column:1 / -1; }
+.opt[aria-pressed="true"]{ background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+[data-theme="brutal"] .opt[aria-pressed="true"]{ border-color:var(--ink); }
+.opt:active{ background:var(--surface2); }
+.f-foot{ display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:34px; color:var(--muted); font-size:13.5px; }
+.f-foot b{ color:var(--ink); }
+
+/* --- búsqueda --- */
+.search{
+  display:flex; align-items:center; gap:8px; margin:12px 16px 6px; padding:0 6px 0 12px; height:46px;
+  border:var(--bw) solid var(--line); border-radius:var(--radius-sm); background:var(--surface); color:var(--muted);
+}
+[data-theme="terracota"] .search{ border:2px solid var(--line); }
+.search input{
+  flex:1; min-width:0; height:100%; border:0; outline:0; background:transparent; color:var(--ink);
+  font:inherit; font-size:16px;
+}
+.search input::placeholder{ color:var(--muted); opacity:1; }
+.search input::-webkit-search-cancel-button{ display:none; }
+
+/* --- lista --- */
+.list{ list-style:none; display:flex; flex-direction:column; gap:var(--row-gap); padding:6px 0 28px; }
+.row-wrap{ position:relative; margin:0 var(--row-mx); }
+.row{
+  width:100%; text-align:left; display:grid; grid-template-columns:44px 1fr; gap:14px; align-items:center;
+  padding:14px 58px 14px 16px; min-height:76px;
+  background:var(--row-bg); border:var(--row-border); border-bottom:var(--row-rule);
+  border-radius:var(--row-radius); box-shadow:var(--row-shadow);
+}
+.row:active{ background:var(--surface2); }
+.tile{ width:44px; height:44px; display:grid; place-items:center; border-radius:var(--radius-sm); background:var(--surface2); }
+[data-theme="brutal"] .tile{ border:2.5px solid #0a0a0a; background:var(--surface2); }
+[data-theme="papel"] .tile{ background:transparent; border:1px solid var(--line); }
+.tile .ic{ width:22px; height:22px; stroke:none; fill:currentColor; }
+.tile.red{ color:var(--red); } .tile.black{ color:var(--black); }
+.row-main{ display:flex; flex-direction:column; gap:2px; min-width:0; }
+.row-title{ font-family:var(--f-head); font-weight:var(--head-w); text-transform:var(--head-tt); letter-spacing:var(--head-ls); font-size:18px; line-height:1.15; }
+.row-sub{ color:var(--muted); font-size:14px; line-height:1.3; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.meta{ display:flex; flex-wrap:wrap; gap:3px 12px; margin-top:4px; font-family:var(--f-meta); font-size:12.5px; font-weight:var(--meta-w); text-transform:var(--meta-tt); letter-spacing:var(--meta-ls); color:var(--muted); }
+.meta span{ display:inline-flex; align-items:center; gap:5px; white-space:nowrap; }
+.dot{ width:8px; height:8px; border-radius:50%; background:var(--good); display:inline-block; }
+.dot.medium{ background:var(--warn); }
+[data-theme="brutal"] .dot, [data-theme="papel"] .dot, [data-theme="neon"] .dot{ border-radius:0; }
+.badge{ font-family:var(--f-meta); font-size:11px; font-weight:700; padding:1px 6px; border:1px solid var(--muted); border-radius:var(--chip-r); color:var(--muted); }
+
+.star{ position:absolute; right:6px; top:50%; transform:translateY(-50%); width:46px; height:46px; display:grid; place-items:center; color:var(--muted); }
+.star.on{ color:var(--accent-text); }
+.star-inline{ color:var(--muted); }
+.star-inline.on{ color:var(--accent-text); }
+.star-inline.on .ic{ fill:currentColor; }
+.star.on .ic{ fill:currentColor; }
+[data-theme="brutal"] .star.on, [data-theme="brutal"] .star-inline.on{ color:#0a0a0a; } [data-theme="brutal"] .star.on .ic, [data-theme="brutal"] .star-inline.on .ic{ fill:#ff5a36; }
+
+.nothing{ padding:36px 28px; text-align:center; color:var(--muted); display:flex; flex-direction:column; align-items:center; gap:10px; }
+.nothing h3{ font-family:var(--f-head); font-weight:var(--head-w); text-transform:var(--head-tt); letter-spacing:var(--head-ls); font-size:20px; color:var(--ink); }
+
+/* --- mazo --- */
+#screen-deck{ display:flex; flex-direction:column; overflow:hidden; }
+.deck{ flex:1; min-height:0; display:flex; flex-direction:column; gap:10px; padding:14px 16px 12px; }
+.card-stack{ position:relative; flex:1; min-height:0; }
+.dcard{ position:absolute; inset:0; touch-action:pan-y; }
+.dcard.animating{ transition:transform .26s ease, opacity .26s ease; }
+.dcard.enter{ animation:cardIn .28s ease-out; }
+.dcard.enter-r{ animation:cardInR .26s ease-out; }
+.dcard.enter-l{ animation:cardInL .26s ease-out; }
+@keyframes cardInR{ from{ opacity:0; transform:translateX(44px) rotate(2.5deg); } to{ opacity:1; transform:none; } }
+@keyframes cardInL{ from{ opacity:0; transform:translateX(-44px) rotate(-2.5deg); } to{ opacity:1; transform:none; } }
+@keyframes cardIn{ from{ opacity:0; transform:translateY(14px) scale(.985); } to{ opacity:1; transform:none; } }
+/* Cara de la carta: toda ella se desplaza. Sin preserve-3d, que impide el scroll táctil en Android. */
+.face{
+  --fx:20px; --ft:20px; --fb:18px;
+  position:absolute; inset:0; overflow-y:auto; overscroll-behavior:contain; -webkit-overflow-scrolling:touch;
+  touch-action:pan-y;   /* imprescindible: si no, el navegador cancela el deslizamiento horizontal de la ficha */
+  background:var(--card-bg); border:var(--card-border); border-radius:var(--radius); box-shadow:var(--card-shadow);
+  padding:var(--ft) var(--fx) var(--fb); display:flex; flex-direction:column; gap:14px;
+}
+.face > *{ flex:none; }
+.face-top{ display:flex; align-items:center; justify-content:space-between; }
+.face .tile{ width:40px; height:40px; }
+.card-title{ font-family:var(--f-head); font-weight:var(--head-w); text-transform:var(--head-tt); letter-spacing:var(--head-ls); font-size:30px; line-height:1.08; overflow-wrap:break-word; }
+.card-tag{ color:var(--muted); font-size:15.5px; line-height:1.4; margin-top:6px; }
+.facts{ display:grid; gap:12px; padding-top:14px; border-top:var(--bw) solid var(--line); }
+[data-theme="terracota"] .facts{ border-top:2px dashed var(--line); }
+.fact dt{ font-family:var(--f-meta); font-size:12px; font-weight:var(--meta-w); text-transform:var(--meta-tt); letter-spacing:var(--meta-ls); color:var(--muted); margin-bottom:2px; }
+[data-theme="medianoche"] .fact dt, [data-theme="fieltro"] .fact dt, [data-theme="brutal"] .fact dt, [data-theme="terracota"] .fact dt{ color:var(--accent-text); }
+.fact dd{ font-size:15.5px; line-height:1.4; }
+.face-mid{ display:flex; flex-direction:column; gap:14px; }
+.face-foot{
+  position:sticky; bottom:calc(var(--fb) * -1); z-index:1; margin:auto calc(var(--fx) * -1) calc(var(--fb) * -1); padding:12px var(--fx) var(--fb);
+  background:var(--card-bg); display:grid; gap:10px; border-radius:0 0 var(--radius) var(--radius);
+}
+.face-foot .meta{ margin-top:0; }
+/* Difumina el texto que pasa por debajo del botón fijo: se ve que hay más contenido, no un corte brusco. */
+.face-foot::before{ content:""; position:absolute; left:0; right:0; top:-12px; height:12px; pointer-events:none; background:linear-gradient(to top, var(--card-bg), transparent); }
+.card-actions{ display:flex; gap:10px; align-items:center; }
+.card-actions .btn{ flex:1; }
+.sq{ width:46px; height:46px; display:grid; place-items:center; border:var(--bw) solid var(--line); border-radius:var(--radius-sm); color:var(--muted); box-shadow:var(--btn-shadow); }
+[data-theme="terracota"] .sq{ border:2px solid var(--line); }
+.sq.on{ color:var(--accent-text); } .sq.on .ic{ fill:currentColor; }
+.deck-nav{ display:grid; grid-template-columns:48px 1fr 48px 48px; align-items:center; gap:6px; }
+.deck-nav .progress{ text-align:center; color:var(--muted); font-family:var(--f-meta); font-size:13.5px; font-weight:var(--meta-w); font-variant-numeric:tabular-nums; }
+.nav-btn{ width:48px; height:44px; display:grid; place-items:center; border:var(--bw) solid var(--line); border-radius:var(--radius-sm); }
+[data-theme="terracota"] .nav-btn{ border:2px solid var(--line); }
+.nav-btn:active{ background:var(--surface2); }
+.nav-btn .flip-l{ transform:scaleX(-1); }
+.face.back .face-head{
+  position:sticky; top:calc(var(--ft) * -1); z-index:2; display:flex; align-items:center; justify-content:space-between; gap:10px;
+  margin:calc(var(--ft) * -1) calc(var(--fx) * -1) 0; padding:var(--ft) var(--fx) 12px;
+  background:var(--card-bg); border-bottom:var(--bw) solid var(--line); border-radius:var(--radius) var(--radius) 0 0;
+}
+.face.back .face-head h2{ font-family:var(--f-head); font-weight:var(--head-w); text-transform:var(--head-tt); letter-spacing:var(--head-ls); font-size:24px; line-height:1.1; }
+
+/* --- reglas (tarjeta trasera y pantalla de detalle) --- */
+.detail-head{
+  display:flex; align-items:center; gap:4px; padding:6px 6px 6px 4px; position:sticky; top:0; z-index:2;
+  background:var(--bg); border-bottom:var(--bw) solid var(--line);
+}
+[data-theme="terracota"] .detail-head{ border-bottom:0; }
+.detail-head h2{ flex:1; min-width:0; font-family:var(--f-head); font-weight:var(--head-w); text-transform:var(--head-tt); letter-spacing:var(--head-ls); font-size:22px; line-height:1.15; padding:0 4px; }
+.rules{ padding:16px 18px 32px; display:flex; flex-direction:column; gap:18px; }
+.face.back .rules{ padding:0; }
+.rules .meta{ margin-top:0; font-size:13px; }
+.party-row{
+  display:flex; align-items:center; gap:12px; padding:12px 14px;
+  border:var(--bw) solid var(--line); border-radius:var(--radius-sm); background:var(--surface);
+}
+[data-theme="terracota"] .party-row{ border:0; box-shadow:0 2px 0 rgba(59,36,23,.12); }
+.party-row .txt{ flex:1; min-width:0; }
+.party-row b{ display:block; font-size:15px; }
+.party-row small{ color:var(--muted); font-size:13px; }
+.switch{
+  position:relative; width:50px; height:30px; flex:none; border-radius:var(--chip-r);
+  background:var(--surface2); border:var(--bw) solid var(--line);
+}
+[data-theme="terracota"] .switch{ border:2px solid var(--line); }
+.switch::after{ content:""; position:absolute; top:3px; left:3px; width:22px; height:22px; border-radius:inherit; background:var(--ink); transition:transform .18s; }
+[data-theme="brutal"] .switch::after, [data-theme="papel"] .switch::after{ border-radius:0; }
+.switch[aria-checked="true"]{ background:var(--accent); border-color:var(--accent); }
+.switch[aria-checked="true"]::after{ transform:translateX(20px); background:var(--accent-ink); }
+[data-theme="brutal"] .switch[aria-checked="true"]{ border-color:#0a0a0a; }
+.party-note{ padding:12px 14px; border-left:4px solid var(--accent); background:var(--accent-soft); border-radius:0 var(--radius-sm) var(--radius-sm) 0; font-size:15px; }
+.sec-label{ font-family:var(--f-meta); font-size:12.5px; font-weight:700; text-transform:var(--meta-tt); letter-spacing:var(--meta-ls); color:var(--accent-text); margin-bottom:8px; }
+[data-theme="fieltro"] .sec-label, [data-theme="terracota"] .sec-label, [data-theme="brutal"] .sec-label{ font-size:13px; }
+.steps{ list-style:none; display:grid; gap:10px; counter-reset:s; }
+.steps li{ position:relative; padding-left:34px; font-size:15.5px; line-height:1.45; counter-increment:s; }
+.steps li::before{
+  content:counter(s); position:absolute; left:0; top:1px; width:24px; height:24px; display:grid; place-items:center;
+  border-radius:var(--chip-r); background:var(--surface2); color:var(--ink);
+  font-family:var(--f-meta); font-size:12.5px; font-weight:700;
+}
+.steps.bullets li::before{ content:""; width:8px; height:8px; left:8px; top:8px; background:var(--accent); }
+[data-theme="brutal"] .steps li::before, [data-theme="neon"] .steps li::before, [data-theme="papel"] .steps li::before{ border-radius:0; }
+.ref{ width:100%; border-collapse:collapse; font-size:14.5px; }
+.ref td{ padding:8px 0; border-bottom:1px solid var(--line); vertical-align:top; }
+.ref td:first-child{ font-weight:700; padding-right:14px; width:42%; }
+.ref td:last-child{ color:var(--ink); }
+.ref tr:last-child td{ border-bottom:0; }
+.house-list{ list-style:none; display:grid; gap:8px; }
+.house-item{ display:flex; align-items:flex-start; gap:8px; padding:10px 6px 10px 12px; border:var(--bw) solid var(--line); border-radius:var(--radius-sm); background:var(--surface); font-size:15px; }
+[data-theme="terracota"] .house-item{ border:0; box-shadow:0 2px 0 rgba(59,36,23,.12); }
+.house-item span{ flex:1; min-width:0; overflow-wrap:anywhere; -webkit-user-select:text; user-select:text; padding-top:5px; }
+.house-empty{ color:var(--muted); font-size:14.5px; }
+.house-form{ display:grid; gap:8px; margin-top:10px; }
+textarea.ta, input.tx{
+  width:100%; font:inherit; font-size:16px; color:var(--ink); background:var(--surface);
+  border:var(--bw) solid var(--line); border-radius:var(--radius-sm); padding:11px 12px; outline:0; resize:none;
+}
+[data-theme="terracota"] textarea.ta, [data-theme="terracota"] input.tx{ border:2px solid var(--line); }
+textarea.ta:focus, input.tx:focus{ border-color:var(--accent); }
+textarea.ta::placeholder, input.tx::placeholder{ color:var(--muted); opacity:1; }
+
+/* --- marcador --- */
+.score{ padding:14px 16px 32px; display:flex; flex-direction:column; gap:14px; }
+.score-title{ font-family:var(--f-head); font-weight:var(--head-w); text-transform:var(--head-tt); letter-spacing:var(--head-ls); font-size:26px; line-height:1.1; }
+.s-opts{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.s-opts .lbl{ color:var(--muted); font-size:13.5px; margin-right:2px; }
+.sbanner{ padding:11px 14px; border-left:4px solid var(--accent); background:var(--accent-soft); border-radius:0 var(--radius-sm) var(--radius-sm) 0; font-size:15px; font-weight:600; }
+.sscroll-wrap{ position:relative; }
+.sscroll{ overflow-x:auto; overscroll-behavior-x:contain; border:var(--bw) solid var(--line); border-radius:var(--radius); background:var(--surface); box-shadow:var(--row-shadow); }
+[data-theme="terracota"] .sscroll{ border:0; box-shadow:0 3px 0 rgba(59,36,23,.14), 0 10px 20px rgba(59,36,23,.08); }
+/* sombras en los bordes que avisan de que hay más jugadores a ese lado */
+.sscroll-wrap::before, .sscroll-wrap::after{
+  content:""; position:absolute; top:var(--bw); bottom:var(--bw); width:26px; z-index:3; pointer-events:none; opacity:0; transition:opacity .15s;
+}
+.sscroll-wrap::after{ right:var(--bw); background:linear-gradient(to left, rgba(0,0,0,.42), transparent); border-radius:0 var(--radius) var(--radius) 0; }
+.sscroll-wrap::before{ left:calc(var(--bw) + 36px); background:linear-gradient(to right, rgba(0,0,0,.42), transparent); }
+.sscroll-wrap.can-r::after, .sscroll-wrap.can-l::before{ opacity:1; }
+[data-theme="papel"] .sscroll-wrap::after, [data-theme="terracota"] .sscroll-wrap::after, [data-theme="brutal"] .sscroll-wrap::after{ background:linear-gradient(to left, rgba(0,0,0,.2), transparent); }
+[data-theme="papel"] .sscroll-wrap::before, [data-theme="terracota"] .sscroll-wrap::before, [data-theme="brutal"] .sscroll-wrap::before{ background:linear-gradient(to right, rgba(0,0,0,.2), transparent); }
+.sgrid{ display:grid; grid-template-columns:36px repeat(var(--n), minmax(78px, 1fr)); min-width:min-content; align-content:start; }
+.sgrid > *{ min-height:48px; padding:6px 4px; display:flex; align-items:center; justify-content:center; text-align:center; border-bottom:1px solid var(--line); border-right:1px solid var(--line); font-variant-numeric:tabular-nums; }
+.sgrid > .lc{ border-right:0; }
+/* columna de rondas fija a la izquierda mientras se desliza */
+.sgrid .corner, .sgrid .rn, .sgrid .totl{ position:sticky; left:0; z-index:2; }
+.sgrid .corner{ background:var(--surface2); }
+.sgrid .rn, .sgrid .totl{ background:var(--surface); }
+.sgrid .hd{ flex-direction:column; gap:2px; font-weight:700; font-size:14px; background:var(--surface2); line-height:1.15; min-width:0; }
+.sgrid .hd .nm{ display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; overflow-wrap:break-word; max-width:100%; }
+.sgrid .hd small{ font-size:11px; color:var(--accent-text); font-weight:700; }
+.sgrid .hd.dealer{ outline:2px solid var(--accent); outline-offset:-2px; }
+.sgrid .rn{ color:var(--muted); font-family:var(--f-meta); font-size:12px; font-weight:var(--meta-w); }
+.sgrid .tot{ font-family:var(--f-head); font-weight:var(--head-w); font-size:22px; }
+.sgrid .tot.lead{ color:var(--accent-text); box-shadow:inset 0 -3px 0 var(--accent); }
+.sgrid .totl{ font-family:var(--f-meta); font-size:11px; font-weight:700; color:var(--muted); text-transform:var(--meta-tt); letter-spacing:0; padding:6px 0; }
+.sgrid > .c{ padding:0; align-items:stretch; }
+.sgrid button.cell{ font-size:17px; font-weight:600; width:100%; min-height:48px; display:grid; place-items:center; }
+.sgrid button.cell.blank{ color:var(--muted); }
+.sgrid button.cell:active{ background:var(--surface2); }
+.scroll-hint{ display:flex; align-items:center; gap:8px; margin-top:-4px; color:var(--muted); font-size:13px; }
+.scroll-hint .sh-text{ flex:1; display:flex; align-items:center; gap:6px; min-width:0; line-height:1.25; }
+.sq-btn{
+  width:38px; height:34px; flex:none; display:grid; place-items:center; color:var(--ink);
+  border:var(--bw) solid var(--line); border-radius:var(--radius-sm); background:var(--surface);
+}
+[data-theme="terracota"] .sq-btn{ border:2px solid var(--line); }
+.sq-btn:disabled{ opacity:.35; }
+.sq-btn:active:not(:disabled){ background:var(--surface2); }
+.s-actions{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.s-actions .btn.block{ grid-column:1 / -1; }
+.s-actions .btn{ padding:0 12px; }
+.score-empty{ color:var(--muted); font-size:14.5px; text-align:center; padding:6px 0; }
+
+/* --- hojas inferiores (teclado, nombre, confirmación) --- */
+.sheet-root{ position:fixed; inset:0; z-index:50; display:flex; align-items:flex-end; }
+.sheet-backdrop{ position:absolute; inset:0; background:rgba(0,0,0,.55); animation:fadeIn .18s; }
+.sheet{
+  position:relative; width:100%; max-height:92%; overflow-y:auto;
+  background:var(--surface); color:var(--ink);
+  border-top:var(--bw) solid var(--line); border-radius:var(--radius) var(--radius) 0 0;
+  padding:18px 18px calc(18px + env(safe-area-inset-bottom, 0px));
+  animation:slideUp .22s ease-out;
+  display:flex; flex-direction:column; gap:14px;
+}
+[data-theme="brutal"] .sheet{ border-top:2.5px solid #0a0a0a; }
+[data-theme="neon"] .sheet{ border-top:1.5px solid #26e6d4; }
+@keyframes slideUp{ from{ transform:translateY(40px); opacity:0; } to{ transform:none; opacity:1; } }
+@keyframes fadeIn{ from{ opacity:0; } to{ opacity:1; } }
+.sheet h3{ font-family:var(--f-head); font-weight:var(--head-w); text-transform:var(--head-tt); letter-spacing:var(--head-ls); font-size:21px; line-height:1.15; }
+.sheet p{ color:var(--muted); font-size:15px; }
+.sheet-actions{ display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:10px; }
+.kp-display{
+  text-align:center; font-family:var(--f-head); font-weight:var(--head-w); font-size:44px; line-height:1.1; min-height:56px;
+  font-variant-numeric:tabular-nums; padding:4px 0;
+}
+.kp-display.dim{ color:var(--muted); }
+.kp{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+.kp button{
+  min-height:54px; font-size:22px; font-weight:600; font-family:var(--f-body);
+  border:var(--bw) solid var(--line); border-radius:var(--radius-sm); background:var(--bg); display:grid; place-items:center;
+}
+[data-theme="terracota"] .kp button{ border:2px solid var(--line); }
+.kp button:active{ background:var(--surface2); }
+
+/* --- ajustes --- */
+.settings{ padding:16px 16px 36px; display:flex; flex-direction:column; gap:22px; }
+.set-sec h3{ font-family:var(--f-meta); font-size:12.5px; font-weight:700; text-transform:var(--meta-tt); letter-spacing:var(--meta-ls); color:var(--accent-text); margin-bottom:10px; }
+[data-theme="fieltro"] .set-sec h3, [data-theme="terracota"] .set-sec h3, [data-theme="brutal"] .set-sec h3, [data-theme="medianoche"] .set-sec h3{ font-size:13.5px; }
+.seg{ display:grid; grid-auto-flow:column; grid-auto-columns:1fr; border:var(--bw) solid var(--line); border-radius:var(--radius-sm); overflow:hidden; }
+[data-theme="terracota"] .seg{ border:2px solid var(--line); }
+.seg button{ min-height:44px; font-weight:700; }
+.seg button[aria-pressed="true"]{ background:var(--accent); color:var(--accent-ink); }
+.themes{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.theme-opt{ display:block; text-align:left; padding:6px; border:2px solid transparent; border-radius:calc(var(--radius) + 4px); color:var(--ink); }
+.theme-opt[aria-pressed="true"]{ border-color:var(--accent-text); }
+.theme-card{
+  background:var(--bg); color:var(--ink); border:1px solid var(--line); border-radius:var(--radius);
+  padding:0; overflow:hidden; box-shadow:var(--card-shadow);
+}
+.theme-card .tc-bar{ height:18px; background:var(--bar-bg); border-bottom:var(--bar-rule); display:flex; align-items:center; gap:4px; padding:0 8px; }
+.theme-card .tc-bar i{ width:7px; height:7px; background:var(--accent); display:block; border-radius:var(--chip-r); }
+.theme-card .tc-body{ padding:10px 10px 12px; display:grid; gap:8px; }
+.theme-card .tc-aa{ font-family:var(--f-head); font-weight:var(--head-w); text-transform:var(--head-tt); letter-spacing:var(--head-ls); font-size:24px; line-height:1; color:var(--ink); }
+.theme-card .tc-rows{ display:grid; gap:5px; }
+.theme-card .tc-rows i{ display:block; height:7px; background:var(--line); border-radius:var(--chip-r); opacity:.9; }
+.theme-card .tc-rows i:nth-child(2){ width:70%; }
+.theme-card .tc-pill{ height:22px; width:56%; background:var(--accent); border-radius:var(--chip-r); box-shadow:var(--btn-shadow); }
+.theme-name{ display:flex; align-items:center; justify-content:space-between; padding:8px 4px 2px; font-weight:700; font-size:15px; }
+.theme-name .ic{ width:18px; height:18px; color:var(--accent-text); stroke-width:2.4; }
+.set-row{ display:flex; flex-direction:column; gap:10px; }
+.set-note{ color:var(--muted); font-size:13px; line-height:1.4; }
+.set-row .btn .ic{ margin-right:8px; }
+.icon-btn[aria-pressed="true"]{ background:var(--accent); color:var(--accent-ink); }
+.store{ padding:16px 16px 36px; display:flex; flex-direction:column; gap:16px; }
+.store-intro{ color:var(--muted); font-size:15px; }
+.theme-desc{ color:var(--muted); font-size:13px; line-height:1.3; padding:0 4px; }
+.theme-state{ padding:8px 4px 2px; font-family:var(--f-meta); font-size:12.5px; font-weight:700; color:var(--muted); text-transform:var(--meta-tt); letter-spacing:var(--meta-ls); }
+.theme-state.on{ color:var(--accent-text); }
+.about{ color:var(--muted); font-size:14px; line-height:1.5; }
+.about b{ color:var(--ink); }
+
+/* --- tutorial de primer uso --- */
+.tour-root{ position:fixed; inset:0; z-index:80; transition:background .2s; }
+.tour-root.dim{ background:rgba(0,0,0,.86); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+.tour-block{ position:absolute; inset:0; }
+.tour-spot{
+  position:fixed; pointer-events:none; border-radius:var(--radius-sm);
+  box-shadow:0 0 0 9999px rgba(0,0,0,.78); outline:2px solid var(--accent); outline-offset:0;
+  transition:left .26s ease, top .26s ease, width .26s ease, height .26s ease;
+}
+/* el cuadro tiene borde de acento y sombra propia: se distingue del fondo en todos los temas */
+.tour-pop{
+  position:fixed; z-index:1;
+  background:var(--surface); color:var(--ink); border:2px solid var(--accent); border-radius:var(--radius);
+  box-shadow:var(--card-shadow), 0 14px 40px rgba(0,0,0,.55);
+  padding:14px 16px 12px; display:flex; flex-direction:column; gap:7px;
+  transition:left .26s ease, top .26s ease;
+}
+.tour-pop:focus{ outline:none; }
+.tour-pop.hero{ align-items:flex-start; padding-top:20px; }
+.tour-logo{ width:52px; height:52px; margin-bottom:2px; }
+.tour-count{ font-family:var(--f-meta); font-size:12px; font-weight:var(--meta-w); text-transform:var(--meta-tt); letter-spacing:var(--meta-ls); color:var(--accent-text); }
+.tour-title{ font-family:var(--f-head); font-weight:var(--head-w); text-transform:var(--head-tt); letter-spacing:var(--head-ls); font-size:21px; line-height:1.15; }
+.tour-pop.hero .tour-title{ font-size:25px; }
+.tour-body{ color:var(--ink); font-size:15.5px; line-height:1.45; }
+.tour-legend{ list-style:none; margin:2px 0 0; padding:0; display:grid; gap:8px; }
+.tour-legend li{ display:flex; align-items:center; gap:12px; }
+.tour-legend .ic{ color:var(--accent-text); width:24px; height:24px; }
+.tour-legend .lg-dot{ width:9px; height:9px; margin:0 7.5px; border-radius:50%; background:var(--accent); flex:none; }
+.tour-legend b{ display:block; font-size:14.5px; line-height:1.2; }
+.tour-legend span{ display:block; color:var(--muted); font-size:13.5px; line-height:1.25; }
+.tour-bar{ height:5px; border-radius:3px; background:var(--line); opacity:.9; margin:4px 0 2px; overflow:hidden; }
+.tour-bar i{ display:block; height:100%; background:var(--accent); border-radius:3px; transition:width .26s ease; }
+.tour-actions{ display:flex; align-items:center; gap:8px; margin-top:4px; }
+.tour-actions .grow{ flex:1; }
+.tour-actions .btn{ min-height:44px; white-space:nowrap; flex:none; }
+.tour-skip{ padding-left:0; color:var(--muted); }
+/* flechita que apunta al elemento resaltado */
+.tour-pop.below::before, .tour-pop.above::before{
+  content:""; position:absolute; left:var(--ax, 50%); width:14px; height:14px; background:var(--surface); transform:translateX(-50%) rotate(45deg);
+}
+.tour-pop.below::before{ top:-9px; border-left:2px solid var(--accent); border-top:2px solid var(--accent); }
+.tour-pop.above::before{ bottom:-9px; border-right:2px solid var(--accent); border-bottom:2px solid var(--accent); }
+/* pista de deslizar, dentro del cuadro: un dedo que va de "Retroceder" (izquierda) a "Avanzar" (derecha) */
+.tour-cue{ position:relative; height:44px; margin:2px 0; display:flex; align-items:center; justify-content:space-between; }
+.cue-end{
+  display:inline-flex; align-items:center; gap:4px; padding:0 10px; height:34px; border-radius:999px;
+  background:var(--bg); color:var(--ink); border:2px solid var(--accent); font-size:13.5px; font-weight:700; white-space:nowrap;
+}
+.cue-end .ic{ color:var(--accent-text); }
+.cue-dot{
+  position:absolute; left:50%; top:50%; width:34px; height:34px; margin:-17px 0 0 -17px; border-radius:50%;
+  background:var(--accent); opacity:.9; border:3px solid var(--ink); box-shadow:0 3px 10px rgba(0,0,0,.4);
+  animation:cueMove 1.1s ease-in-out infinite alternate;
+}
+@keyframes cueMove{ from{ transform:translateX(calc(var(--tr, 28px) * -1)); } to{ transform:translateX(var(--tr, 28px)); } }
+@media (prefers-reduced-motion: reduce){
+  *{ transition-duration:.01ms !important; animation-duration:.01ms !important; }
+  .cue-dot{ animation:none; }
+}
+@media (max-height:640px){
+  .card-title{ font-size:26px; }
+  .face{ --fx:16px; --ft:16px; --fb:14px; gap:10px; }
+}
+
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-chev-d" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.6l2.5 5.2 5.7.8-4.1 4 1 5.7L12 16.6l-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M5.5 4h13L20 9H4z"/><path d="M4 9a2.667 2.667 0 0 0 5.333 0 2.667 2.667 0 0 0 5.334 0 2.667 2.667 0 0 0 5.333 0"/><path d="M5.5 12.2V20h13v-7.8"/><path d="M10 20v-4.5h4V20"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c0-3.2 2.4-5.2 5.5-5.2s5.5 2 5.5 5.2"/><circle cx="17" cy="9.5" r="2.3"/><path d="M16.2 14.2c2.6.1 4.3 1.8 4.3 4.3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-games" viewBox="0 0 24 24"><path d="M9 6.5h11M9 12h11M9 17.5h11"/><g fill="currentColor" stroke="none"><circle cx="4.7" cy="6.5" r="1.1"/><circle cx="4.7" cy="12" r="1.1"/><circle cx="4.7" cy="17.5" r="1.1"/></g></symbol>
+    <symbol id="i-deck" viewBox="0 0 24 24"><rect x="8" y="3.5" width="11.5" height="16" rx="2.2"/><path d="M5 7.5V19a2 2 0 0 0 2 2h9"/></symbol>
+    <symbol id="i-score" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9.5h16M9.5 9.5V20"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M9.5 7V4.8h5V7M7 7l.9 12.2h8.2L17 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M4 7.5h3.2c3.6 0 4.6 9 8.4 9H20M4 16.5h3.2c1.3 0 2.2-1.1 3-2.6M13.4 10c.8-1.4 1.7-2.5 2.9-2.5H20"/><path d="M17.6 5.2L20 7.5l-2.4 2.3M17.6 14.2l2.4 2.3-2.4 2.3"/></symbol>
+    <symbol id="i-funnel" viewBox="0 0 24 24"><path d="M4 5.5h16l-6 7V19l-4 1.8v-8.3z"/></symbol>
+    <symbol id="i-backspace" viewBox="0 0 24 24"><path d="M9.2 6h9.3A1.5 1.5 0 0 1 20 7.5v9a1.5 1.5 0 0 1-1.5 1.5H9.2L3.8 12z"/><path d="M12.6 9.6l4 4.8M16.6 9.6l-4 4.8"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M6 21V4M6 5h11.5l-2.6 3.6 2.6 3.6H6"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 5.5A1.5 1.5 0 0 1 6.5 4H19v14.5H6.8A1.8 1.8 0 0 0 5 20.3z"/><path d="M5 20.3A1.8 1.8 0 0 0 6.8 22H19v-3.5"/></symbol>
+    <symbol id="i-spade" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.8c3.2 3.7 7.3 6.2 7.3 10a3.7 3.7 0 0 1-6.2 2.7c.1 2 .6 3.3 1.9 5H9c1.3-1.7 1.8-3 1.9-5a3.7 3.7 0 0 1-6.2-2.7c0-3.800 4.100-6.300 7.300-10z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 20.8C5.300 15.800 3 12.500 3 9.200A4.600 4.600 0 0 1 12 7.600 4.600 4.600 0 0 1 21 9.200c0 3.300-2.300 6.600-9 11.600z"/></symbol>
+    <symbol id="i-diamond" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.400l7 9.600-7 9.600L5 12z"/></symbol>
+    <symbol id="i-club" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><circle cx="12" cy="7.6" r="3.7"/><circle cx="7.2" cy="14" r="3.7"/><circle cx="16.8" cy="14" r="3.7"/><path d="M12 12c0 3.200-.6 5.300-2.200 8.400h4.400C12.600 17.300 12 15.200 12 12z"/></g></symbol>
+    <symbol id="i-logo" viewBox="0 0 32 32">
+      <g transform="rotate(-12 15 17)"><rect x="5.500" y="4" width="17" height="24" rx="3.200" fill="none" stroke="currentColor" stroke-width="2"/></g>
+      <rect x="10.500" y="5.500" width="17" height="24" rx="3.200" fill="var(--accent)"/>
+      <path d="M16.800 13l3.200-2v14.500" fill="none" stroke="var(--accent-ink)" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div id="app">
+  <header class="appbar">
+    <button class="brand" id="logoBtn" type="button" data-i18n-aria="homeAria">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="wordmark" id="wordmark">One Deck</span>
+    </button>
+    <button class="icon-btn" id="storeBtn" type="button" aria-pressed="false" data-i18n-aria="storeAria">
+      <svg class="ic" aria-hidden="true"><use href="#i-store"/></svg>
+    </button>
+  </header>
+
+  <main class="content" id="content">
+    <section class="screen" id="screen-games" hidden>
+      <div class="slot" id="slotGames"></div>
+      <div class="search">
+        <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+        <input id="searchInput" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" data-i18n-ph="searchPlaceholder">
+        <button class="icon-btn small" id="searchClear" type="button" hidden data-i18n-aria="searchClear"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </div>
+      <ul class="list" id="gameList"></ul>
+      <div class="nothing" id="listEmpty" hidden></div>
+    </section>
+
+    <section class="screen" id="screen-deck">
+      <div class="slot" id="slotDeck"></div>
+      <div class="deck" id="deckArea"></div>
+    </section>
+
+    <section class="screen" id="screen-score" hidden></section>
+    <section class="screen" id="screen-settings" hidden></section>
+    <section class="screen detail" id="screen-detail" hidden></section>
+    <section class="screen detail" id="screen-store" hidden></section>
+  </main>
+
+  <nav class="tabbar" id="tabbar">
+    <button class="tab" type="button" data-tab="deck"><svg class="ic" aria-hidden="true"><use href="#i-deck"/></svg><span data-i18n="navDeck">Mazo</span></button>
+    <button class="tab" type="button" data-tab="games"><svg class="ic" aria-hidden="true"><use href="#i-games"/></svg><span data-i18n="navGames">Juegos</span></button>
+    <button class="tab" type="button" data-tab="score"><svg class="ic" aria-hidden="true"><use href="#i-score"/></svg><span data-i18n="navScore">Marcador</span></button>
+    <button class="tab" type="button" data-tab="settings"><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg><span data-i18n="navSettings">Ajustes</span></button>
+  </nav>
+</div>
+
+<div class="sheet-root" id="sheetRoot" hidden></div>
+<div class="tour-root" id="tourRoot" hidden></div>
+
+<script>
+(function(){
+"use strict";
+  // ---------------------------------------------------------------
+  // Textos de la interfaz. {n}, {name}… se reemplazan al usarlos.
+  // ---------------------------------------------------------------
+  const STRINGS = {
+    es:{
+      appName:"One Deck",
+      homeAria:"One Deck: ir al Mazo",
+      storeAria:"Apariencias",
+      navGames:"Juegos", navDeck:"Mazo", navScore:"Marcador", navSettings:"Ajustes",
+
+      searchPlaceholder:"Buscar un juego",
+      searchClear:"Borrar búsqueda",
+      filtersTitle:"Filtros",
+      filtersToggle:"Mostrar u ocultar filtros",
+      players:"Jugadores", time:"Tiempo",
+      anyPlayers:"Todos", anyTime:"Sin límite",
+      timeUpTo:"Hasta {n} min",
+      pickPlayers:"¿Cuántos van a jugar?", pickPlayersHint:"Muestra los juegos que se pueden jugar con esa cantidad.",
+      pickTime:"Tiempo máximo", pickTimeHint:"Muestra los juegos que duran hasta ese tiempo.",
+      playersPick:"{n} jugadores", playersPickOne:"1 jugador",
+      sumPlayers:"{n} jug.", sumTime:"hasta {n} min", countShort:"{n} de {t}", dealerShort:"Reparte",
+      chipFavs:"Favoritos", chipEasy:"Fácil", chipMedium:"Media",
+      chipDeckEn:"Baraja inglesa", chipDeckEs:"Baraja española",
+      countAll:"{t} juegos", countSome:"{n} de {t} juegos", countOne:"{n} de {t} juegos",
+      clearFilters:"Limpiar filtros",
+      noMatchTitle:"Ningún juego coincide",
+      noMatchBody:"Prueba con otros filtros o borra la búsqueda.",
+      noFavTitle:"Aún no tienes favoritos",
+      noFavBody:"Toca la estrella de un juego para guardarlo aquí.",
+
+      playersN:"{n} jugadores", playersOne:"1 jugador", playersRange:"{a}–{b} jugadores",
+      minutes:"{n} min",
+      diffEasy:"Fácil", diffMedium:"Media",
+      deckEn:"Baraja inglesa", deckEs:"Baraja española",
+      favAdd:"Guardar en favoritos", favRemove:"Quitar de favoritos",
+
+      goal:"Objetivo", material:"Material",
+      viewRules:"Ver reglas", back:"Volver",
+      prevGame:"Juego anterior", nextGame:"Juego siguiente",
+      shuffle:"Barajar",
+      deckPosition:"{i} de {n}",
+      deckEmptyTitle:"No hay juegos para mostrar",
+      deckEmptyBody:"Cambia los filtros para volver a llenar el mazo.",
+
+      setup:"Preparación", howToPlay:"Cómo se juega",
+      partyMode:"Modo fiesta", partyHint:"Suma una regla para beber a cada juego",
+      partyLabel:"Versión fiesta",
+      openScore:"Abrir marcador",
+      houseRules:"Reglas de la casa",
+      houseRulePlaceholder:"Escribe tu propia regla o variación",
+      houseRuleAdd:"Agregar regla",
+      houseRuleEmpty:"Todavía no hay reglas de la casa para este juego.",
+      houseRuleDelete:"Eliminar regla",
+      closeRules:"Cerrar reglas",
+
+      scoreTitle:"Marcador",
+      round:"Ronda", roundShort:"R{n}", total:"Total",
+      addRound:"Agregar ronda", addPlayer:"Agregar jugador", addPlayerShort:"Jugador",
+      newGame:"Nueva partida",
+      dealer:"¿Quién reparte?", dealerIs:"Reparte {name}",
+      winnerHas:"Gana quien tenga", fewest:"Menos puntos", most:"Más puntos",
+      target:"Meta", noTarget:"Sin meta", setTarget:"Fijar meta",
+      targetReached:"Meta de {target} alcanzada. Va ganando {name}.",
+      leading:"Va ganando {name}",
+      playerN:"Jugador {n}",
+      scoreFor:"{name} · ronda {r}",
+      keySave:"Guardar", keyNext:"Siguiente", keyCancel:"Cancelar", keyBackspace:"Borrar dígito", keySign:"Cambiar signo",
+      playerName:"Nombre del jugador", removePlayer:"Quitar jugador", save:"Guardar",
+      confirmNewTitle:"¿Empezar una partida nueva?",
+      confirmNewBody:"Se borran las rondas. Los jugadores se quedan.",
+      start:"Empezar", cancel:"Cancelar",
+      scoreEmpty:"Agrega una ronda para empezar a anotar.",
+      scoreHint:"Desliza hacia los lados para ver a los {n} jugadores", scrollLeft:"Ver jugadores a la izquierda", scrollRight:"Ver jugadores a la derecha",
+      resetScore:"Reiniciar marcador", confirmResetBody:"Se borran jugadores, rondas y meta. No se puede deshacer.", resetBtn:"Reiniciar",
+      tourStep:"{i} de {n}", tourSkip:"Saltar", tourSkipAria:"Saltar el tutorial", tourNext:"Siguiente", tourBack:"Atrás", tourStart:"Empezar", tourFinish:"Terminar",
+      tourWelcomeT:"Bienvenido a One Deck", tourWelcomeB:"Tus juegos de cartas a mano. En menos de un minuto te muestro lo básico.",
+      tourCardT:"La ficha del juego", tourCardB:"Aquí aparece un juego a la vez. Desliza la ficha hacia la derecha para avanzar al siguiente y hacia la izquierda para volver al anterior. La estrella lo guarda en favoritos.",
+      tourRulesT:"Ver reglas", tourRulesB:"Toca aquí para ver cómo se juega: objetivo, preparación y reglas paso a paso. Ahí también puedes anotar tus reglas de la casa.",
+      tourNavT:"Flechas y mezclar", tourNavB:"Las flechas también cambian de juego. El botón del centro mezcla el mazo para que te toque uno al azar.",
+      tourFiltersT:"Filtros", tourFiltersB:"Abre este panel para elegir cuántos jugadores son, cuánto tiempo tienen y qué tan difícil lo quieren. El mazo y la lista solo mostrarán juegos que encajen.",
+      tourTabsT:"Las cuatro secciones", tourTabsB:"Abajo tienes cuatro botones:",
+      tourLegDeck:"Un juego a la vez", tourLegGames:"Lista completa con buscador", tourLegScore:"Puntos de la partida", tourLegSettings:"Idioma, modo fiesta y tutorial",
+      tourScoreT:"Tu marcador", tourScoreB:"Cada columna es un jugador y cada fila, una ronda. Toca un nombre para cambiarlo o una casilla para corregir sus puntos. Es un ejemplo: no toca tus datos.",
+      tourAddroundT:"Agregar ronda", tourAddroundB:"Toca aquí cuando termine una ronda. Se abre un teclado y te pide los puntos de cada jugador, uno por uno.",
+      tourWinnerT:"Quién va ganando", tourWinnerB:"Elige si gana quien tenga menos o más puntos y, si quieres, fija una meta. El aviso de abajo te dice quién va ganando.",
+      tourMoreT:"Más opciones", tourMoreB:"",
+      tourLegAdd:"Suma otro jugador (hasta 10)", tourLegNew:"Borra rondas, conserva jugadores", tourLegDealer:"Sortea quién reparte", tourLegReset:"Borra todo y empieza de cero",
+      tourCueBack:"Retroceder", tourCueNext:"Avanzar",
+      tourStoreT:"Apariencias", tourStoreB:"Cambia los colores y las letras de la app. Hay 6 estilos y el cambio es inmediato.",
+      tourLogoT:"Volver al Mazo", tourLogoB:"Toca One Deck, arriba a la izquierda, para volver al Mazo desde cualquier pantalla. Puedes ver este tutorial otra vez en Ajustes.",
+      help:"Ayuda", tourReplay:"Ver tutorial de nuevo", tourReplayHint:"Un recorrido rápido por lo más importante.",
+
+      settingsTitle:"Ajustes",
+      language:"Idioma",
+      play:"Juego",
+      data:"Datos",
+      clearFavs:"Borrar favoritos", clearRules:"Borrar reglas de la casa",
+      confirmClearFavsTitle:"¿Borrar todos los favoritos?",
+      confirmClearRulesTitle:"¿Borrar todas las reglas de la casa?",
+      confirmClearScoreTitle:"¿Reiniciar el marcador?",
+      confirmIrreversible:"No se puede deshacer.",
+      deleteBtn:"Borrar",
+      about:"One Deck · versión {v}",
+      aboutBody:"Tus juegos de cartas a mano, sin conexión.",
+      storeTitle:"Apariencias", storeIntro:"Elige cómo se ve One Deck. El cambio es inmediato y se queda guardado.",
+      themeInUse:"En uso", themeUse:"Usar", theme:"Tema",
+      themeFieltroD:"Mesa de juego: verde oscuro y latón.", themePapelD:"Impreso: tinta negra y un sello rojo.",
+      themeMedianocheD:"Negro puro con acento celeste.", themeTerracotaD:"Barro cálido y formas suaves.",
+      themeNeonD:"Violeta, rosa y turquesa de arcade.", themeBrutalD:"Crema, negro grueso y sombras duras.",
+
+      themeFieltro:"Fieltro", themePapel:"Papel", themeMedianoche:"Medianoche",
+      themeTerracota:"Terracota", themeNeon:"Neón", themeBrutal:"Brutal"
+    },
+    en:{
+      appName:"One Deck",
+      homeAria:"One Deck: go to the Deck",
+      storeAria:"Appearances",
+      navGames:"Games", navDeck:"Deck", navScore:"Scores", navSettings:"Settings",
+
+      searchPlaceholder:"Search for a game",
+      searchClear:"Clear search",
+      filtersTitle:"Filters",
+      filtersToggle:"Show or hide filters",
+      players:"Players", time:"Time",
+      anyPlayers:"Any", anyTime:"No limit",
+      timeUpTo:"Up to {n} min",
+      pickPlayers:"How many are playing?", pickPlayersHint:"Shows the games you can play with that many people.",
+      pickTime:"Maximum time", pickTimeHint:"Shows the games that last up to that long.",
+      playersPick:"{n} players", playersPickOne:"1 player",
+      sumPlayers:"{n} pl.", sumTime:"up to {n} min", countShort:"{n} of {t}", dealerShort:"Dealer",
+      chipFavs:"Favorites", chipEasy:"Easy", chipMedium:"Medium",
+      chipDeckEn:"Standard deck", chipDeckEs:"Spanish deck",
+      countAll:"{t} games", countSome:"{n} of {t} games", countOne:"{n} of {t} games",
+      clearFilters:"Clear filters",
+      noMatchTitle:"No games match",
+      noMatchBody:"Try different filters or clear the search.",
+      noFavTitle:"No favorites yet",
+      noFavBody:"Tap the star on a game to keep it here.",
+
+      playersN:"{n} players", playersOne:"1 player", playersRange:"{a}–{b} players",
+      minutes:"{n} min",
+      diffEasy:"Easy", diffMedium:"Medium",
+      deckEn:"Standard deck", deckEs:"Spanish deck",
+      favAdd:"Add to favorites", favRemove:"Remove from favorites",
+
+      goal:"Goal", material:"What you need",
+      viewRules:"View rules", back:"Back",
+      prevGame:"Previous game", nextGame:"Next game",
+      shuffle:"Shuffle",
+      deckPosition:"{i} of {n}",
+      deckEmptyTitle:"No games to show",
+      deckEmptyBody:"Change the filters to fill the deck again.",
+
+      setup:"Setup", howToPlay:"How to play",
+      partyMode:"Party mode", partyHint:"Adds a drinking rule to every game",
+      partyLabel:"Party version",
+      openScore:"Open scoreboard",
+      houseRules:"House rules",
+      houseRulePlaceholder:"Write your own rule or variation",
+      houseRuleAdd:"Add rule",
+      houseRuleEmpty:"No house rules for this game yet.",
+      houseRuleDelete:"Delete rule",
+      closeRules:"Close rules",
+
+      scoreTitle:"Scoreboard",
+      round:"Round", roundShort:"R{n}", total:"Total",
+      addRound:"Add round", addPlayer:"Add player", addPlayerShort:"Player",
+      newGame:"New game",
+      dealer:"Who deals?", dealerIs:"{name} deals",
+      winnerHas:"Winner has", fewest:"Fewest points", most:"Most points",
+      target:"Target", noTarget:"No target", setTarget:"Set target",
+      targetReached:"Target of {target} reached. {name} is ahead.",
+      leading:"{name} is ahead",
+      playerN:"Player {n}",
+      scoreFor:"{name} · round {r}",
+      keySave:"Save", keyNext:"Next", keyCancel:"Cancel", keyBackspace:"Delete digit", keySign:"Toggle sign",
+      playerName:"Player name", removePlayer:"Remove player", save:"Save",
+      confirmNewTitle:"Start a new game?",
+      confirmNewBody:"Rounds are cleared. Players stay.",
+      start:"Start", cancel:"Cancel",
+      scoreEmpty:"Add a round to start scoring.",
+      scoreHint:"Swipe sideways to see all {n} players", scrollLeft:"Show players to the left", scrollRight:"Show players to the right",
+      resetScore:"Reset scoreboard", confirmResetBody:"Players, rounds and target are cleared. This can't be undone.", resetBtn:"Reset",
+      tourStep:"{i} of {n}", tourSkip:"Skip", tourSkipAria:"Skip the tutorial", tourNext:"Next", tourBack:"Back", tourStart:"Start", tourFinish:"Finish",
+      tourWelcomeT:"Welcome to One Deck", tourWelcomeB:"Your card games at hand. I'll show you the basics in under a minute.",
+      tourCardT:"The game card", tourCardB:"One game shows up at a time. Swipe the card to the right to go to the next one and to the left to go back to the previous one. The star saves it to favorites.",
+      tourRulesT:"See the rules", tourRulesB:"Tap here to see how it's played: goal, setup and step-by-step rules. You can also jot down your house rules there.",
+      tourNavT:"Arrows and shuffle", tourNavB:"The arrows also change the game. The middle button shuffles the deck so you get a random one.",
+      tourFiltersT:"Filters", tourFiltersB:"Open this panel to choose how many players you are, how much time you have and how hard you want it. The deck and the list will only show games that fit.",
+      tourTabsT:"The four sections", tourTabsB:"Down below there are four buttons:",
+      tourLegDeck:"One game at a time", tourLegGames:"Full list with search", tourLegScore:"The game's points", tourLegSettings:"Language, party mode, tutorial",
+      tourScoreT:"Your scoreboard", tourScoreB:"Each column is a player and each row is a round. Tap a name to change it or a cell to fix its points. It's just an example: your data isn't touched.",
+      tourAddroundT:"Add round", tourAddroundB:"Tap here when a round ends. A keypad opens and asks for each player's points, one by one.",
+      tourWinnerT:"Who's winning", tourWinnerB:"Choose whether the one with the fewest or the most points wins and, if you like, set a goal. The notice below tells you who is ahead.",
+      tourMoreT:"More options", tourMoreB:"",
+      tourLegAdd:"Add another player (up to 10)", tourLegNew:"Clears rounds, keeps players", tourLegDealer:"Picks who deals", tourLegReset:"Clears everything and starts over",
+      tourCueBack:"Back", tourCueNext:"Forward",
+      tourStoreT:"Appearances", tourStoreB:"Change the colors and the lettering of the app. There are 6 styles and the change is instant.",
+      tourLogoT:"Back to the Deck", tourLogoB:"Tap One Deck, top left, to return to the Deck from any screen. You can watch this tutorial again in Settings.",
+      help:"Help", tourReplay:"Watch the tutorial again", tourReplayHint:"A quick tour of the most important things.",
+
+      settingsTitle:"Settings",
+      language:"Language",
+      play:"Play",
+      data:"Data",
+      clearFavs:"Clear favorites", clearRules:"Clear house rules",
+      confirmClearFavsTitle:"Clear all favorites?",
+      confirmClearRulesTitle:"Clear all house rules?",
+      confirmClearScoreTitle:"Reset the scoreboard?",
+      confirmIrreversible:"This can't be undone.",
+      deleteBtn:"Delete",
+      about:"One Deck · version {v}",
+      aboutBody:"Your card games at hand, offline.",
+      storeTitle:"Appearances", storeIntro:"Choose how One Deck looks. The change is instant and it's remembered.",
+      themeInUse:"In use", themeUse:"Use", theme:"Theme",
+      themeFieltroD:"Card table: dark green and brass.", themePapelD:"Print: black ink and a red stamp.",
+      themeMedianocheD:"Pure black with a sky-blue accent.", themeTerracotaD:"Warm clay and soft shapes.",
+      themeNeonD:"Arcade violet, pink and teal.", themeBrutalD:"Cream, thick black and hard shadows.",
+
+      themeFieltro:"Felt", themePapel:"Paper", themeMedianoche:"Midnight",
+      themeTerracota:"Terracotta", themeNeon:"Neon", themeBrutal:"Brutalist"
+    }
+  };
+
+const GAMES_BASE = [
+    { id:"golf", minPlayers:2, maxPlayers:6, time:20, difficulty:"easy", suit:"♣",
+      name:{ es:"Golf", en:"Golf" },
+      tagline:{ es:"Consigue la puntuación más baja cambiando cartas de tu cuadrícula.", en:"Get the lowest score by swapping cards in your grid." },
+      setup:{
+        es:["Reparte 6 cartas a cada jugador.","Colócalas boca abajo en una cuadrícula de 2×3.","Cada jugador voltea 2 de sus cartas al inicio.","Pon el resto como mazo y voltea una carta junto a él para el descarte."],
+        en:["Deal 6 cards to each player.","Lay them face-down in a 2×3 grid.","Each player flips 2 of their own cards to start.","Place the rest as the draw pile and flip one card next to it to start the discard."]
+      },
+      play:{
+        es:["En tu turno, roba del mazo o del descarte.","Puedes usar la carta para reemplazar una de tu cuadrícula.","Descarta la carta que reemplazaste.","Gana quien tenga la puntuación más baja al final de la ronda."],
+        en:["On your turn, draw from the pile or the discard.","You can use it to replace one of your grid cards.","Discard the card you replaced.","Whoever has the lowest score at the end of the round wins."]
+      },
+      party:{ es:"Quien tenga la puntuación más alta reparte la próxima ronda… y paga una ronda.", en:"Whoever scores highest deals the next round… and buys the next round." }
+    },
+
+    { id:"presidente", minPlayers:3, maxPlayers:8, time:20, difficulty:"easy", suit:"♠",
+      name:{ es:"Presidente", en:"President" },
+      tagline:{ es:"Deshazte de tus cartas primero para subir de rango.", en:"Ditch your cards first to climb the ranks." },
+      setup:{
+        es:["Reparte todo el mazo por igual entre los jugadores.","Empieza quien tenga el 3 de tréboles (o la carta más baja acordada)."],
+        en:["Deal the whole deck evenly among the players.","Whoever holds the 3 of clubs (or the agreed lowest card) starts."]
+      },
+      play:{
+        es:["Juega una carta o combinación igual o mayor a la anterior.","Si no puedes o no quieres jugar, pasas.","El primero en quedarse sin cartas es el Presidente.","El último en terminar será el Vagabundo en la próxima ronda."],
+        en:["Play a card or combo equal to or higher than the last one played.","If you can't or don't want to play, pass.","First to run out of cards becomes President.","Last one left holding cards becomes the Scum next round."]
+      },
+      party:{ es:"El Vagabundo debe servirle una bebida al Presidente antes de repartir de nuevo.", en:"The Scum has to serve the President a drink before the next deal." }
+    },
+
+    { id:"guerra", minPlayers:2, maxPlayers:4, time:15, difficulty:"easy", suit:"♥",
+      name:{ es:"Guerra", en:"War" },
+      tagline:{ es:"La carta más alta gana la baza. Directo y sin vueltas.", en:"Highest card wins the trick. No strategy, no mercy." },
+      setup:{
+        es:["Reparte todo el mazo en partes iguales.","Cada jugador mantiene su montón boca abajo, sin mirarlo."],
+        en:["Deal the whole deck evenly.","Each player keeps their pile face-down, unseen."]
+      },
+      play:{
+        es:["Todos voltean su carta superior a la vez.","La carta más alta se lleva todas las cartas en juego.","Si hay empate, es 'guerra': cada uno pone 3 cartas boca abajo y 1 boca arriba.","Gana quien termine con todas las cartas."],
+        en:["Everyone flips their top card at the same time.","Highest card takes everything in play.","On a tie, it's 'war': each player lays 3 cards face-down and 1 face-up.","Whoever ends up with the whole deck wins."]
+      },
+      party:{ es:"Cada vez que haya 'guerra', los que empataron beben mientras se resuelve.", en:"Every time there's a 'war', whoever tied has to drink while it plays out." }
+    },
+
+    { id:"velocidad", minPlayers:2, maxPlayers:2, time:10, difficulty:"medium", suit:"♦",
+      name:{ es:"Velocidad", en:"Speed" },
+      tagline:{ es:"Descarta tu mano antes que tu rival, sin turnos ni pausas.", en:"Empty your hand before your opponent — no turns, no pauses." },
+      setup:{
+        es:["Reparte 5 cartas de mano a cada jugador.","Reparte 4 montones boca abajo como reserva de cada lado.","Coloca 1 carta boca arriba en el centro para cada jugador."],
+        en:["Deal 5 cards to each player's hand.","Deal 4 face-down piles as a reserve on each side.","Place 1 card face-up in the center for each player."]
+      },
+      play:{
+        es:["Ambos juegan a la vez cartas consecutivas (subiendo o bajando) sobre los montones centrales.","Si nadie puede jugar, cada uno voltea una carta nueva de su reserva.","Gana quien se quede sin cartas en la mano primero."],
+        en:["Both players simultaneously play consecutive cards (up or down) onto the center piles.","If neither can play, both flip a new card from their reserve.","First to empty their hand wins."]
+      },
+      party:{ es:"El que pierde bebe un sorbo por cada carta que le quedó en la mano.", en:"The loser drinks one sip for every card left in their hand." }
+    },
+
+    { id:"manotazo", minPlayers:2, maxPlayers:6, time:15, difficulty:"medium", suit:"♣",
+      name:{ es:"Manotazo", en:"Slap" },
+      tagline:{ es:"Reacciona rápido y golpea el montón en el momento justo.", en:"React fast and slap the pile at exactly the right moment." },
+      setup:{
+        es:["Reparte todo el mazo boca abajo entre los jugadores, sin mirar las cartas."],
+        en:["Deal the whole deck face-down among the players, unseen."]
+      },
+      play:{
+        es:["Por turnos, cada jugador voltea su carta superior sobre el montón central.","Si salen dos figuras seguidas o dos cartas iguales seguidas, todos intentan golpear el montón primero.","Quien golpea primero se lleva todo el montón.","Gana quien consiga todas las cartas."],
+        en:["Taking turns, each player flips their top card onto the center pile.","If two face cards land in a row, or two matching cards land in a row, everyone races to slap the pile.","Whoever slaps first takes the whole pile.","Whoever collects the whole deck wins."]
+      },
+      party:{ es:"El último en golpear el montón en cada jugada bebe un sorbo.", en:"Whoever slaps last each time takes a sip." }
+    },
+
+    { id:"farsante", minPlayers:3, maxPlayers:8, time:25, difficulty:"medium", suit:"♠",
+      name:{ es:"Farsante", en:"Cheat" },
+      tagline:{ es:"Miente sobre tus cartas sin que te descubran.", en:"Lie about your cards without getting caught." },
+      setup:{
+        es:["Reparte todo el mazo entre los jugadores.","Acuerden el orden de valores (As, 2, 3…) para las jugadas."],
+        en:["Deal the whole deck among the players.","Agree on a value order (Ace, 2, 3…) for plays."]
+      },
+      play:{
+        es:["En tu turno, coloca boca abajo una o más cartas anunciando el valor que 'toca'.","Puedes mentir sobre lo que realmente juegas.","Cualquiera puede gritar '¡Farsante!' para retar la jugada.","Si mentiste, te llevas el montón; si no, se lo lleva quien retó.","Gana quien se quede sin cartas primero."],
+        en:["On your turn, place one or more cards face-down, announcing the value that's 'due'.","You can lie about what you're actually playing.","Anyone can shout 'Cheat!' to challenge the play.","If you lied, you take the pile; if not, the challenger takes it.","First to empty their hand wins."]
+      },
+      party:{ es:"Si te descubren mintiendo, bebes un sorbo por cada carta que jugaste esa vez.", en:"If you get caught lying, drink one sip for every card you played that turn." }
+    },
+
+    { id:"reyes", minPlayers:2, maxPlayers:4, time:20, difficulty:"easy", suit:"♥",
+      name:{ es:"Reyes en la esquina", en:"Kings in the Corner" },
+      tagline:{ es:"Arma secuencias alternando colores hasta vaciar tu mano.", en:"Build descending, alternating-color runs until your hand is empty." },
+      setup:{
+        es:["Reparte 7 cartas a cada jugador.","Coloca 4 cartas boca arriba formando una cruz en el centro.","El resto queda como mazo para robar."],
+        en:["Deal 7 cards to each player.","Lay 4 cards face-up in a cross in the center.","The rest becomes the draw pile."]
+      },
+      play:{
+        es:["En tu turno, roba una carta del mazo.","Coloca cartas sobre las filas centrales en orden descendente, alternando color.","Un Rey solo puede colocarse en una esquina vacía para abrir una fila nueva.","Gana quien se quede sin cartas primero."],
+        en:["On your turn, draw a card from the pile.","Play cards onto the center rows in descending order, alternating color.","A King can only go in an empty corner to start a new row.","First to empty their hand wins."]
+      },
+      party:{ es:"Cada vez que coloques un Rey en la esquina, elige a alguien que beba.", en:"Every time you place a King in the corner, pick someone to drink." }
+    },
+
+    { id:"cucharas", minPlayers:3, maxPlayers:8, time:15, difficulty:"easy", suit:"♦",
+      name:{ es:"Cucharas", en:"Spoons" },
+      tagline:{ es:"Junta 4 cartas iguales y agarra una cuchara antes que nadie.", en:"Collect 4 of a kind and grab a spoon before anyone else." },
+      setup:{
+        es:["Pon cucharas (o cualquier objeto) en el centro: una menos que el número de jugadores.","Reparte 4 cartas a cada jugador."],
+        en:["Put spoons (or any object) in the center: one fewer than the number of players.","Deal 4 cards to each player."]
+      },
+      play:{
+        es:["Todos juegan a la vez: toma una carta de tu izquierda, pasa una a tu derecha.","En cuanto reúnas 4 cartas iguales, toma una cuchara con disimulo.","En cuanto alguien toma una cuchara, todos deben tomar una también.","Quien se queda sin cuchara pierde la ronda."],
+        en:["Everyone plays at once: take a card from your left, pass one to your right.","As soon as you collect 4 of a kind, quietly grab a spoon.","As soon as anyone grabs a spoon, everyone must grab one too.","Whoever's left without a spoon loses the round."]
+      },
+      party:{ es:"Quien se queda sin cuchara bebe y reparte la siguiente ronda.", en:"Whoever's left without a spoon drinks and deals the next round." }
+    },
+
+    { id:"blackjack", minPlayers:2, maxPlayers:7, time:15, difficulty:"easy", suit:"♠",
+      name:{ es:"Blackjack", en:"Blackjack" },
+      tagline:{ es:"Acércate a 21 sin pasarte y vence a la banca.", en:"Get closer to 21 than the dealer without going over." },
+      setup:{
+        es:["Elige a un jugador como la banca (el que reparte).","Reparte 2 cartas a cada jugador y 2 a la banca, una de ellas boca arriba.","Las figuras valen 10, el As vale 1 u 11 y las demás cartas valen su número."],
+        en:["Pick one player to be the dealer (the bank).","Deal 2 cards to each player and 2 to the dealer, one of them face-up.","Face cards are worth 10, an Ace is 1 or 11, and every other card is worth its number."]
+      },
+      play:{
+        es:["Por turnos, cada jugador pide carta o se planta.","Si tu total pasa de 21, te pasaste y pierdes la mano.","Un As con una carta de valor 10 en tus dos primeras cartas es Blackjack y gana, salvo que la banca también lo tenga.","Cuando todos terminan, la banca revela su carta y pide hasta llegar a 17 o más.","Ganas si quedas más cerca de 21 que la banca, o si la banca se pasa; en un empate nadie gana."],
+        en:["Taking turns, each player hits (takes a card) or stands.","If your total goes over 21, you bust and lose the hand.","An Ace plus a 10-value card as your first two cards is Blackjack and wins, unless the dealer has one too.","When everyone is done, the dealer reveals their card and draws until reaching 17 or more.","You win if you finish closer to 21 than the dealer, or if the dealer busts; a tie is a push."]
+      },
+      party:{ es:"Quien se pasa de 21 bebe un sorbo; quien saca Blackjack reparte dos.", en:"Anyone who busts takes a sip; whoever hits Blackjack hands out two." }
+    },
+
+    { id:"holdem", minPlayers:2, maxPlayers:9, time:45, difficulty:"medium", suit:"♦",
+      name:{ es:"Texas Hold'em", en:"Texas Hold'em" },
+      tagline:{ es:"Combina tus 2 cartas con las de la mesa y arma la mejor mano de 5.", en:"Combine your 2 cards with the table's to make the best 5-card hand." },
+      setup:{
+        es:["Cada jugador empieza con la misma cantidad de fichas (o monedas) para apostar.","Reparte 2 cartas boca abajo a cada jugador.","Los dos jugadores a la izquierda del repartidor ponen las apuestas obligatorias iniciales (las ciegas); la segunda es el doble de la primera.","Las cartas comunitarias se irán revelando en el centro de la mesa."],
+        en:["Everyone starts with the same number of chips (or coins) to bet.","Deal 2 cards face-down to each player.","The two players left of the dealer post the forced opening bets (the blinds); the second is double the first.","Community cards will be revealed in the middle of the table."]
+      },
+      play:{
+        es:["Ronda de apuestas: cada jugador puede retirarse, igualar la apuesta o subirla (o pasar si nadie ha apostado).","El flop: se revelan 3 cartas comunitarias y hay otra ronda de apuestas.","El turn y el river: se revela una cuarta y luego una quinta carta, cada una con su ronda de apuestas.","En el showdown gana quien forme la mejor mano de 5 cartas con sus 2 cartas y las 5 de la mesa, y se lleva el bote.","Orden de las manos, de mayor a menor: escalera real, escalera de color, póker (cuatro iguales), full, color, escalera, trío, doble par, par y carta alta."],
+        en:["Betting round: each player can fold, call, or raise (or check if no one has bet).","The flop: 3 community cards are revealed, followed by another betting round.","The turn and the river: a fourth and then a fifth card are revealed, each followed by a betting round.","At the showdown, the best 5-card hand using your 2 cards and the 5 on the table wins the pot.","Hand ranking, high to low: royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, one pair, high card."]
+      },
+      party:{ es:"Quien se retira antes del flop bebe un sorbo.", en:"Anyone who folds before the flop takes a sip." }
+    },
+
+    { id:"rummy", minPlayers:2, maxPlayers:6, time:30, difficulty:"medium", suit:"♣",
+      name:{ es:"Rummy", en:"Rummy" },
+      tagline:{ es:"Forma tríos y escaleras y quédate sin cartas antes que los demás.", en:"Form sets and runs and go out before everyone else." },
+      setup:{
+        es:["Reparte 10 cartas si son 2 jugadores, 7 si son 3 o 4, y 6 si son 5 o 6.","Pon el resto como mazo y voltea una carta al lado para iniciar el descarte."],
+        en:["Deal 10 cards for 2 players, 7 for 3 or 4, and 6 for 5 or 6.","Place the rest as the draw pile and flip one card beside it to start the discard pile."]
+      },
+      play:{
+        es:["En tu turno, roba la carta superior del mazo o del descarte.","Puedes bajar combinaciones: tríos o cuartetos del mismo valor, o escaleras de 3 o más cartas seguidas del mismo palo.","También puedes agregar cartas a las combinaciones que ya estén en la mesa.","Termina tu turno descartando una carta.","Quien se queda sin cartas gana la ronda y anota los puntos de las cartas que les quedan a los demás (figuras 10, As 1, el resto su número)."],
+        en:["On your turn, draw the top card from the pile or the discard.","You may lay down melds: sets of 3 or 4 of the same rank, or runs of 3 or more consecutive cards of the same suit.","You can also add cards to melds already on the table.","End your turn by discarding one card.","Whoever goes out first wins the round and scores the points left in everyone else's hands (face cards 10, Ace 1, others their number)."]
+      },
+      party:{ es:"Quien se queda con más puntos en la mano al final de la ronda bebe un sorbo.", en:"Whoever is stuck with the most points in hand at the end of the round takes a sip." }
+    },
+
+    { id:"crazyeights", minPlayers:2, maxPlayers:7, time:15, difficulty:"easy", suit:"♥",
+      name:{ es:"Ochos locos", en:"Crazy Eights" },
+      tagline:{ es:"Iguala el palo o el número y usa los 8 como comodines.", en:"Match the suit or the rank and use 8s as wild cards." },
+      setup:{
+        es:["Reparte 7 cartas a cada jugador si son 2, o 5 si son 3 o más.","Pon el resto como mazo y voltea una carta para iniciar el descarte."],
+        en:["Deal 7 cards each if there are 2 players, or 5 each if there are 3 or more.","Place the rest as the draw pile and flip one card to start the discard pile."]
+      },
+      play:{
+        es:["En tu turno, juega una carta que coincida en palo o en valor con la carta superior del descarte.","Los 8 son comodines: puedes jugarlos en cualquier momento y eliges el palo que sigue.","Si no puedes jugar, roba del mazo hasta sacar una carta jugable.","Gana quien se quede sin cartas primero."],
+        en:["On your turn, play a card that matches the top discard in suit or rank.","8s are wild: play one anytime and choose the suit that comes next.","If you can't play, draw from the pile until you get a playable card.","First to empty their hand wins."]
+      },
+      party:{ es:"Cada vez que juegues un 8, elige a alguien que beba.", en:"Every time you play an 8, pick someone to drink." }
+    },
+
+    { id:"gofish", minPlayers:2, maxPlayers:6, time:15, difficulty:"easy", suit:"♦",
+      name:{ es:"A pescar", en:"Go Fish" },
+      tagline:{ es:"Pide cartas a tus rivales y junta cuatro del mismo valor.", en:"Ask your rivals for cards and collect four of a kind." },
+      setup:{
+        es:["Reparte 7 cartas a cada jugador si son 2 o 3, o 5 cartas si son 4 o más.","Pon el resto boca abajo en el centro: es el estanque."],
+        en:["Deal 7 cards each if there are 2 or 3 players, or 5 each if there are 4 or more.","Place the rest face-down in the middle: that's the pond."]
+      },
+      play:{
+        es:["En tu turno, pídele a otro jugador todas sus cartas de un valor que ya tengas en la mano (por ejemplo: «¿Tienes cuatros?»).","Si las tiene, te las da y sigues pidiendo.","Si no, te dice «¡A pescar!» y robas una carta del estanque; tu turno termina.","Cada vez que reúnes las 4 cartas de un mismo valor, las bajas a la mesa como un libro.","Gana quien tenga más libros cuando se acaben las cartas."],
+        en:["On your turn, ask another player for all their cards of a rank you already hold (for example: “Do you have any fours?”).","If they have them, they hand them over and you keep asking.","If not, they say “Go fish!” and you draw one card from the pond; your turn ends.","Whenever you collect all 4 cards of one rank, lay them down as a book.","Whoever has the most books when the cards run out wins."]
+      },
+      party:{ es:"Cada vez que te toque ir a pescar, bebes un sorbo.", en:"Every time you have to go fish, take a sip." }
+    },
+
+    { id:"hearts", minPlayers:4, maxPlayers:4, time:30, difficulty:"medium", suit:"♥",
+      name:{ es:"Corazones", en:"Hearts" },
+      tagline:{ es:"Evita los corazones y la Reina de espadas: gana quien sume menos puntos.", en:"Avoid hearts and the Queen of Spades: fewest points wins." },
+      setup:{
+        es:["Juegan exactamente 4 jugadores, cada uno por su cuenta.","Reparte las 52 cartas: 13 a cada jugador.","Cada jugador pasa 3 cartas a su izquierda antes de empezar (en las manos siguientes se pasa a la derecha, al frente y luego no se pasa).","Empieza quien tenga el 2 de tréboles, y debe jugarlo."],
+        en:["Exactly 4 players, each playing for themselves.","Deal all 52 cards: 13 to each player.","Everyone passes 3 cards to the left before starting (in the next hands, pass right, then across, then no pass).","Whoever holds the 2 of clubs starts and must play it."]
+      },
+      play:{
+        es:["Cada baza: todos juegan una carta y deben seguir el palo de salida si pueden.","Gana la baza la carta más alta del palo de salida; quien la gana se lleva las cartas y abre la siguiente.","No se puede abrir con corazones hasta que alguien haya jugado uno.","Cada corazón vale 1 punto y la Reina de espadas vale 13; gana quien tenga menos puntos.","Si un jugador se lleva todos los corazones y la Reina de espadas, «dispara a la luna»: él suma 0 y los demás 26.","La partida termina cuando alguien llega a 100 puntos."],
+        en:["Each trick: everyone plays one card and must follow the lead suit if possible.","The highest card of the lead suit wins the trick; the winner takes the cards and leads next.","You can't lead hearts until a heart has been played.","Each heart is worth 1 point and the Queen of Spades is worth 13; the lowest score wins.","If one player takes every heart and the Queen of Spades, they “shoot the moon”: they score 0 and everyone else scores 26.","The game ends when someone reaches 100 points."]
+      },
+      party:{ es:"Quien se lleva la Reina de espadas bebe dos sorbos.", en:"Whoever takes the Queen of Spades drinks two sips." }
+    },
+
+    { id:"spades", minPlayers:4, maxPlayers:4, time:45, difficulty:"medium", suit:"♠",
+      name:{ es:"Espadas", en:"Spades" },
+      tagline:{ es:"En pareja, apuesta cuántas bazas ganarás y cumple tu palabra.", en:"Team up, bid how many tricks you'll win, and keep your word." },
+      setup:{
+        es:["Juegan 4 jugadores en 2 parejas; los compañeros se sientan frente a frente.","Reparte las 52 cartas: 13 a cada jugador.","Las espadas son siempre el palo de triunfo y el As es la carta más alta."],
+        en:["4 players in 2 teams; partners sit across from each other.","Deal all 52 cards: 13 to each player.","Spades are always trump and the Ace is the highest card."]
+      },
+      play:{
+        es:["Cada jugador mira su mano y apuesta cuántas bazas cree que ganará; la apuesta de la pareja es la suma de ambas.","Quien está a la izquierda del repartidor abre. Todos deben seguir el palo de salida; si no lo tienes, puedes jugar cualquier carta, incluso una espada para ganar la baza.","No se puede abrir con espadas hasta que alguien haya jugado una.","Gana la baza la espada más alta o, si no hay espadas, la carta más alta del palo de salida.","Si la pareja cumple o supera su apuesta, anota 10 puntos por baza apostada y 1 por cada baza extra; si no, pierde 10 por cada baza apostada.","Gana la primera pareja que llegue a 500 puntos."],
+        en:["Each player looks at their hand and bids how many tricks they expect to win; the team's bid is the sum of both.","The player left of the dealer leads. Everyone must follow the lead suit; if you can't, you may play any card, even a spade to win the trick.","You can't lead spades until one has been played.","The highest spade wins the trick or, if there are no spades, the highest card of the lead suit.","If a team makes or beats its bid, it scores 10 points per bid trick plus 1 for each extra trick; if it falls short, it loses 10 points per bid trick.","The first team to reach 500 points wins."]
+      },
+      party:{ es:"La pareja que no cumple su apuesta bebe un sorbo cada uno.", en:"The team that misses its bid takes a sip each." }
+    },
+
+    { id:"kingscup", minPlayers:3, maxPlayers:10, time:30, difficulty:"easy", suit:"♣",
+      name:{ es:"Círculo de la muerte", en:"Kings Cup" },
+      tagline:{ es:"Cada carta trae una regla distinta; el cuarto Rey se bebe la copa.", en:"Every card brings a different rule; the fourth King drinks the cup." },
+      setup:{
+        es:["Pon un vaso grande en el centro de la mesa y reparte todo el mazo boca abajo formando un círculo alrededor.","Cada jugador tiene su propia bebida (puede ser refresco o agua para jugar sin alcohol).","Por turnos, cada jugador saca una carta del círculo y cumple su regla."],
+        en:["Put a big cup in the center of the table and spread the whole deck face-down in a circle around it.","Everyone has their own drink (soda or water works for playing without alcohol).","Taking turns, each player draws a card from the circle and follows its rule."]
+      },
+      play:{
+        es:["As — cascada: todos beben, empezando por ti; nadie puede parar hasta que pare quien está a su derecha.","2 — tú: elige a alguien que beba. 3 — yo: bebes tú.","4 — suelo: el último en tocar el suelo bebe. 5 — chicos: beben los chicos. 6 — chicas: beben las chicas.","7 — cielo: el último en señalar hacia arriba bebe. 8 — compañero: elige a alguien que beberá cada vez que tú bebas.","9 — rima: di una palabra y los demás van rimando; quien falla bebe. 10 — categorías: elige una categoría y todos dicen algo de ella; quien falla bebe.","J — regla: inventa una regla que todos deben cumplir; quien la rompa bebe. Q — preguntas: haz una pregunta a alguien; debe responder con otra pregunta, y así; quien falla bebe.","K — Rey: los tres primeros reyes vierten un poco de su bebida en la copa central; quien saque el cuarto Rey se bebe lo que haya en la copa."],
+        en:["Ace — waterfall: everyone drinks, starting with you; nobody can stop until the person to their right stops.","2 — you: pick someone to drink. 3 — me: you drink.","4 — floor: the last to touch the floor drinks. 5 — guys: the guys drink. 6 — girls: the girls drink.","7 — heaven: the last to point up drinks. 8 — mate: pick someone who drinks every time you drink.","9 — rhyme: say a word and everyone rhymes in turn; whoever fails drinks. 10 — categories: pick a category and everyone names something in it; whoever fails drinks.","Jack — rule: make up a rule everyone must follow; whoever breaks it drinks. Queen — questions: ask someone a question; they must answer with another question, and so on; whoever fails drinks.","King: the first three Kings pour a little of their drink into the center cup; whoever draws the fourth King drinks whatever is in the cup."]
+      },
+      party:{ es:"La fiesta ya viene incluida: ¡hidrátate entre carta y carta!", en:"The party's built right in — stay hydrated between cards!" }
+    },
+
+    { id:"palace", minPlayers:2, maxPlayers:5, time:20, difficulty:"medium", suit:"♣",
+      name:{ es:"Palacio", en:"Palace" },
+      tagline:{ es:"Deshazte de todas tus cartas; el último que se quede con alguna pierde.", en:"Get rid of all your cards; the last player holding any loses." },
+      setup:{
+        es:["Reparte a cada jugador 3 cartas boca abajo, 3 boca arriba encima de ellas y 3 en la mano.","Antes de empezar, cada jugador puede intercambiar cartas de su mano con las que están boca arriba.","Pon el resto como mazo. Empieza quien tenga la carta más baja en la mano (sin contar 2 ni 10)."],
+        en:["Deal each player 3 cards face-down, 3 face-up on top of them, and 3 in hand.","Before starting, each player may swap cards from their hand with their face-up cards.","Place the rest as the draw pile. Whoever holds the lowest card in hand (not counting 2s or 10s) starts."]
+      },
+      play:{
+        es:["Juega una o más cartas del mismo valor que sean iguales o mayores a la carta superior del montón.","El 2 reinicia el montón: se puede jugar sobre cualquier carta y el siguiente jugador puede poner cualquier valor.","El 10 quema el montón (se retira del juego) y juegas otra vez; cuatro cartas iguales seguidas también lo queman.","Si no puedes jugar, recoges todo el montón en tu mano.","Después de jugar, roba del mazo hasta volver a tener 3 cartas. Cuando se acaben el mazo y tu mano, juega tus cartas boca arriba y luego las de boca abajo, a ciegas; si la carta a ciegas no sirve, la recoges junto con el montón.","El último jugador que se queda con cartas pierde."],
+        en:["Play one or more cards of the same rank that are equal to or higher than the top card of the pile.","A 2 resets the pile: it can be played on anything, and the next player may play any rank.","A 10 burns the pile (it's removed from play) and you go again; four of a kind in a row also burns it.","If you can't play, pick up the whole pile into your hand.","After playing, draw from the pile until you hold 3 cards again. Once the draw pile and your hand are empty, play your face-up cards and then your face-down cards blind; if a blind card can't be played, pick it up along with the pile.","The last player left holding cards loses."]
+      },
+      party:{ es:"Quien recoge el montón bebe un sorbo; el perdedor bebe dos.", en:"Whoever picks up the pile takes a sip; the loser takes two." }
+    },
+
+    { id:"ginrummy", minPlayers:2, maxPlayers:2, time:20, difficulty:"medium", suit:"♦",
+      name:{ es:"Gin Rummy", en:"Gin Rummy" },
+      tagline:{ es:"El duelo de rummy para dos: forma combinaciones y cierra antes que tu rival.", en:"Rummy's two-player duel: form melds and knock before your rival." },
+      setup:{
+        es:["Reparte 10 cartas a cada jugador.","Voltea la siguiente carta para iniciar el descarte; el resto es el mazo.","Los As valen 1, las figuras 10 y las demás cartas su número."],
+        en:["Deal 10 cards to each player.","Flip the next card to start the discard pile; the rest is the draw pile.","Aces are worth 1, face cards 10, and every other card its number."]
+      },
+      play:{
+        es:["En tu turno, roba del mazo o toma la carta superior del descarte, y luego descarta una carta.","Arma combinaciones: tríos o cuartetos del mismo valor, o escaleras de 3 o más cartas seguidas del mismo palo.","Las cartas que no forman parte de una combinación son «basura» y suman sus puntos.","Puedes cerrar si tu basura suma 10 puntos o menos: descartas y muestras tu mano.","Tu rival acomoda sus cartas sueltas en tus combinaciones y se comparan las basuras: si la tuya es menor, anotas la diferencia; si es igual o mayor, tu rival anota la diferencia más 25.","Si cierras sin basura (Gin), anotas la basura de tu rival más 25.","Gana quien llegue primero a 100 puntos."],
+        en:["On your turn, draw from the pile or take the top discard, then discard one card.","Form melds: sets of 3 or 4 of the same rank, or runs of 3 or more consecutive cards of the same suit.","Cards not in a meld are “deadwood” and count against you.","You may knock if your deadwood totals 10 points or less: discard and show your hand.","Your opponent lays off their loose cards onto your melds and the deadwood is compared: if yours is lower, you score the difference; if it's equal or higher, your opponent scores the difference plus 25.","If you go out with no deadwood (Gin), you score your opponent's deadwood plus 25.","First to reach 100 points wins."]
+      },
+      party:{ es:"El que pierde cada mano bebe un sorbo.", en:"The loser of each hand takes a sip." }
+    }
+  ]
+
+  // ---------------------------------------------------------------
+  // Datos extra para los juegos originales: baraja, objetivo, material,
+  // tablas de consulta y modo de marcador sugerido.
+  //   deck: "en" = baraja inglesa/francesa (52) · "es" = baraja española (40)
+  //   score: { mode:"low"|"high", target:número } → ajusta el marcador
+  // ---------------------------------------------------------------
+  const EXTRAS = {
+    golf:{ deck:"en", score:{mode:"low", target:0},
+      goal:{ es:"Terminar con la suma más baja en tu cuadrícula.", en:"Finish with the lowest total in your grid." },
+      material:{ es:"1 baraja inglesa sin jokers. Papel y lápiz para los puntos.", en:"1 standard deck, no jokers. Pen and paper for scores." },
+      ref:[{ title:{es:"Valor de las cartas", en:"Card values"}, rows:[
+        [{es:"As",en:"Ace"},{es:"1",en:"1"}],
+        [{es:"2",en:"2"},{es:"−2",en:"−2"}],
+        [{es:"3 a 10",en:"3 to 10"},{es:"su número",en:"face value"}],
+        [{es:"J y Q",en:"J and Q"},{es:"10",en:"10"}],
+        [{es:"K",en:"K"},{es:"0",en:"0"}],
+        [{es:"Pareja en la misma columna",en:"Pair in the same column"},{es:"0 (se anulan)",en:"0 (cancel out)"}]
+      ]}]
+    },
+    presidente:{ deck:"en",
+      goal:{ es:"Quedarte sin cartas antes que los demás para ser Presidente.", en:"Go out before everyone else to become President." },
+      material:{ es:"1 baraja inglesa. Con 7 u 8 jugadores conviene usar 2 barajas.", en:"1 standard deck. With 7 or 8 players, 2 decks work better." },
+      ref:[{ title:{es:"Orden de las cartas", en:"Card order"}, rows:[
+        [{es:"De menor a mayor",en:"Lowest to highest"},{es:"3 4 5 6 7 8 9 10 J Q K A 2",en:"3 4 5 6 7 8 9 10 J Q K A 2"}]
+      ]}]
+    },
+    guerra:{ deck:"en",
+      goal:{ es:"Quedarte con todas las cartas.", en:"End up with every card." },
+      material:{ es:"1 baraja inglesa. Una mesa plana.", en:"1 standard deck. A flat table." }
+    },
+    velocidad:{ deck:"en",
+      goal:{ es:"Vaciar tu mano antes que tu rival.", en:"Empty your hand before your rival." },
+      material:{ es:"1 baraja inglesa. Mucho espacio en la mesa.", en:"1 standard deck. Plenty of table space." }
+    },
+    manotazo:{ deck:"en",
+      goal:{ es:"Ganar todas las cartas golpeando el montón primero.", en:"Win every card by slapping the pile first." },
+      material:{ es:"1 baraja inglesa.", en:"1 standard deck." }
+    },
+    farsante:{ deck:"en",
+      goal:{ es:"Quedarte sin cartas mintiendo sin que te descubran.", en:"Go out while lying without getting caught." },
+      material:{ es:"1 baraja inglesa (2 si son 6 o más jugadores).", en:"1 standard deck (2 if there are 6 or more players)." }
+    },
+    reyes:{ deck:"en",
+      goal:{ es:"Vaciar tu mano armando filas en la mesa.", en:"Empty your hand by building rows on the table." },
+      material:{ es:"1 baraja inglesa. Mesa amplia para las 4 filas.", en:"1 standard deck. A big table for the 4 rows." }
+    },
+    cucharas:{ deck:"en",
+      goal:{ es:"Juntar 4 cartas iguales y agarrar una cuchara a tiempo.", en:"Collect 4 of a kind and grab a spoon in time." },
+      material:{ es:"1 baraja inglesa y cucharas: una menos que jugadores.", en:"1 standard deck and spoons: one fewer than players." }
+    },
+    blackjack:{ deck:"en",
+      goal:{ es:"Acercarte a 21 más que la banca, sin pasarte.", en:"Get closer to 21 than the dealer without going over." },
+      material:{ es:"1 baraja inglesa. Fichas o monedas para apostar (opcional).", en:"1 standard deck. Chips or coins for betting (optional)." },
+      ref:[{ title:{es:"Valor de las cartas", en:"Card values"}, rows:[
+        [{es:"2 a 10",en:"2 to 10"},{es:"su número",en:"face value"}],
+        [{es:"J, Q, K",en:"J, Q, K"},{es:"10",en:"10"}],
+        [{es:"As",en:"Ace"},{es:"1 u 11",en:"1 or 11"}]
+      ]}]
+    },
+    holdem:{ deck:"en",
+      goal:{ es:"Armar la mejor mano de 5 cartas y llevarte el bote.", en:"Make the best 5-card hand and take the pot." },
+      material:{ es:"1 baraja inglesa. Fichas o monedas para apostar.", en:"1 standard deck. Chips or coins for betting." },
+      ref:[{ title:{es:"Ranking de manos (de mayor a menor)", en:"Hand ranking (high to low)"}, rows:[
+        [{es:"1. Escalera real",en:"1. Royal flush"},{es:"A K Q J 10 del mismo palo",en:"A K Q J 10 of one suit"}],
+        [{es:"2. Escalera de color",en:"2. Straight flush"},{es:"5 seguidas del mismo palo",en:"5 in a row, one suit"}],
+        [{es:"3. Póker",en:"3. Four of a kind"},{es:"4 cartas iguales",en:"4 cards of one rank"}],
+        [{es:"4. Full",en:"4. Full house"},{es:"un trío y un par",en:"three of a kind plus a pair"}],
+        [{es:"5. Color",en:"5. Flush"},{es:"5 del mismo palo",en:"5 of one suit"}],
+        [{es:"6. Escalera",en:"6. Straight"},{es:"5 seguidas, palos distintos",en:"5 in a row, mixed suits"}],
+        [{es:"7. Trío",en:"7. Three of a kind"},{es:"3 cartas iguales",en:"3 cards of one rank"}],
+        [{es:"8. Doble par",en:"8. Two pair"},{es:"dos pares distintos",en:"two different pairs"}],
+        [{es:"9. Par",en:"9. One pair"},{es:"2 cartas iguales",en:"2 cards of one rank"}],
+        [{es:"10. Carta alta",en:"10. High card"},{es:"ninguna de las anteriores",en:"none of the above"}]
+      ]}]
+    },
+    rummy:{ deck:"en", score:{mode:"high", target:0},
+      goal:{ es:"Bajar todas tus cartas en combinaciones y quedarte sin ninguna.", en:"Lay down all your cards in melds and go out." },
+      material:{ es:"1 baraja inglesa sin jokers. Papel y lápiz para los puntos.", en:"1 standard deck, no jokers. Pen and paper for scores." }
+    },
+    crazyeights:{ deck:"en",
+      goal:{ es:"Quedarte sin cartas primero.", en:"Be the first to empty your hand." },
+      material:{ es:"1 baraja inglesa.", en:"1 standard deck." }
+    },
+    gofish:{ deck:"en",
+      goal:{ es:"Juntar la mayor cantidad de libros de 4 cartas iguales.", en:"Collect the most books of 4 matching cards." },
+      material:{ es:"1 baraja inglesa.", en:"1 standard deck." }
+    },
+    hearts:{ deck:"en", score:{mode:"low", target:100},
+      goal:{ es:"Sumar la menor cantidad de puntos: evita los corazones y la Reina de espadas.", en:"Score the fewest points: avoid hearts and the Queen of Spades." },
+      material:{ es:"1 baraja inglesa. Papel y lápiz para los puntos.", en:"1 standard deck. Pen and paper for scores." },
+      ref:[{ title:{es:"Puntos que debes evitar", en:"Points to avoid"}, rows:[
+        [{es:"Cada corazón",en:"Each heart"},{es:"1",en:"1"}],
+        [{es:"Reina de espadas",en:"Queen of Spades"},{es:"13",en:"13"}],
+        [{es:"Total por mano",en:"Total per hand"},{es:"26",en:"26"}]
+      ]}]
+    },
+    spades:{ deck:"en", score:{mode:"high", target:500},
+      goal:{ es:"Cumplir la apuesta de tu pareja y ser la primera en llegar a 500 puntos.", en:"Make your team's bid and be first to 500 points." },
+      material:{ es:"1 baraja inglesa. Papel y lápiz para los puntos.", en:"1 standard deck. Pen and paper for scores." }
+    },
+    kingscup:{ deck:"en",
+      goal:{ es:"Cumplir la regla de cada carta; el cuarto Rey se bebe la copa.", en:"Follow each card's rule; the fourth King drinks the cup." },
+      material:{ es:"1 baraja inglesa, un vaso grande en el centro y una bebida por persona (refresco o agua también sirve).", en:"1 standard deck, a big cup in the middle and a drink each (soda or water works too)." }
+    },
+    palace:{ deck:"en",
+      goal:{ es:"No ser el último jugador con cartas.", en:"Don't be the last player holding cards." },
+      material:{ es:"1 baraja inglesa.", en:"1 standard deck." }
+    },
+    ginrummy:{ deck:"en", score:{mode:"high", target:100},
+      goal:{ es:"Cerrar con poca basura y ser el primero en llegar a 100 puntos.", en:"Knock with little deadwood and be first to 100 points." },
+      material:{ es:"1 baraja inglesa sin jokers. Papel y lápiz para los puntos.", en:"1 standard deck, no jokers. Pen and paper for scores." }
+    }
+  };
+
+  // ---------------------------------------------------------------
+  // Juegos nuevos (baraja española y un solitario)
+  // ---------------------------------------------------------------
+  const GAMES_NEW = [
+    { id:"escoba", minPlayers:2, maxPlayers:4, time:30, difficulty:"medium", suit:"♦", deck:"es", score:{mode:"high", target:21},
+      name:{ es:"Escoba", en:"Escoba" },
+      tagline:{ es:"Captura cartas de la mesa que sumen 15 junto con la tuya.", en:"Capture table cards that add up to 15 with yours." },
+      goal:{ es:"Ser el primero en llegar a 21 puntos capturando cartas y haciendo escobas.", en:"Be first to 21 points by capturing cards and sweeping the table." },
+      material:{ es:"Baraja española de 40 cartas (o una inglesa sin 8, 9 ni 10). Papel y lápiz.", en:"A 40-card Spanish deck (or a standard deck without 8s, 9s and 10s). Pen and paper." },
+      setup:{
+        es:["Reparte 3 cartas a cada jugador y pon 4 cartas boca arriba en la mesa; el resto es el mazo.","Valores: del 1 al 7, su número; sota 8, caballo 9 y rey 10 (con baraja inglesa: J 8, Q 9, K 10).","Cada vez que todos se queden sin cartas, reparte 3 más a cada jugador (sin poner más en la mesa)."],
+        en:["Deal 3 cards to each player and lay 4 face-up on the table; the rest is the draw pile.","Values: 1 to 7 count as their number; jack 8, knight 9 and king 10 (with a standard deck: J 8, Q 9, K 10).","Whenever everyone runs out of cards, deal 3 more to each player (nothing more goes on the table)."]
+      },
+      play:{
+        es:["En tu turno juega una carta de tu mano. Si con ella y cartas de la mesa suman exactamente 15, puedes llevarte ese grupo.","Si no capturas, tu carta se queda en la mesa.","Si con tu captura limpias toda la mesa, haces una «escoba» y anotas 1 punto.","Al final de la mano, las cartas que queden en la mesa son del último jugador que capturó (no cuentan como escoba).","Se anotan puntos por: más cartas, más oros, el siete de oros, la mejor setenta, y 1 por cada escoba.","Gana quien llegue primero a 21 puntos al terminar una mano."],
+        en:["On your turn, play one card from your hand. If it plus table cards total exactly 15, you may take that group.","If you don't capture, your card stays on the table.","If your capture clears the whole table, that's an “escoba” (sweep) and scores 1 point.","At the end of the hand, any cards left on the table go to the last player who captured (that doesn't count as a sweep).","Points are scored for: most cards, most coins, the seven of coins, the best “setenta”, plus 1 per sweep.","First to reach 21 points at the end of a hand wins."]
+      },
+      ref:[{ title:{es:"Puntos de cada mano", en:"Points per hand"}, rows:[
+        [{es:"Cartas",en:"Cards"},{es:"Más cartas capturadas: 1 (empate 20–20: nadie)",en:"Most cards captured: 1 (20–20 tie: nobody)"}],
+        [{es:"Oros",en:"Coins"},{es:"Más oros capturados: 1 (empate 5–5: nadie)",en:"Most coins captured: 1 (5–5 tie: nobody)"}],
+        [{es:"Siete de oros",en:"Seven of coins"},{es:"Quien lo captura: 1",en:"Whoever captures it: 1"}],
+        [{es:"Setenta",en:"Setenta"},{es:"Mejor mano de una carta por palo (7 > 6 > As > 5 > 4 > 3 > 2 > figuras): 1",en:"Best set of one card per suit (7 > 6 > Ace > 5 > 4 > 3 > 2 > face cards): 1"}],
+        [{es:"Escoba",en:"Sweep"},{es:"1 por cada mesa limpiada",en:"1 for each table cleared"}]
+      ]}],
+      party:{ es:"Cada escoba que hagas, elige a alguien que beba.", en:"Every time you sweep the table, pick someone to drink." }
+    },
+
+    { id:"brisca", minPlayers:2, maxPlayers:4, time:20, difficulty:"medium", suit:"♠", deck:"es",
+      name:{ es:"Brisca", en:"Brisca" },
+      tagline:{ es:"Gana bazas con el palo de triunfo y suma más de 60 puntos.", en:"Win tricks with the trump suit and score more than 60 points." },
+      goal:{ es:"Reunir más de 60 de los 120 puntos que hay en el mazo.", en:"Collect more than 60 of the 120 points in the deck." },
+      material:{ es:"Baraja española de 40 cartas (o una inglesa sin 8, 9 ni 10: J = sota, Q = caballo).", en:"A 40-card Spanish deck (or a standard deck without 8s, 9s and 10s: J = sota, Q = knight)." },
+      setup:{
+        es:["Reparte 3 cartas a cada jugador.","Voltea la carta superior del mazo: su palo es el triunfo. Déjala visible bajo el mazo.","Con 4 jugadores se juega en parejas, con los compañeros frente a frente."],
+        en:["Deal 3 cards to each player.","Turn the top card of the draw pile face-up: its suit is trump. Leave it visible under the pile.","With 4 players, play in teams with partners sitting across."]
+      },
+      play:{
+        es:["Sale el jugador a la derecha del repartidor y todos juegan una carta por turno. No es obligatorio seguir el palo.","Gana la baza el triunfo más alto; si no hay triunfos, la carta más alta del palo de salida.","Quien gana la baza se lleva las cartas, roba primero del mazo y sale en la siguiente.","Cuando se acaba el mazo, se juegan las últimas 3 cartas de la mano.","Cuenta los puntos de las cartas ganadas: gana quien pase de 60. Con 60–60, gana quien tenga más cartas."],
+        en:["The player to the dealer's right leads and everyone plays one card per trick. Following suit is not required.","The highest trump wins the trick; if there are no trumps, the highest card of the lead suit wins.","The trick winner takes the cards, draws first from the pile and leads next.","When the pile runs out, the last 3 cards in hand are played.","Count the points in the cards you won: whoever gets more than 60 wins. At 60–60, the player with more cards wins."]
+      },
+      ref:[
+        { title:{es:"Puntos de las cartas", en:"Card points"}, rows:[
+          [{es:"As",en:"Ace"},{es:"11",en:"11"}],
+          [{es:"Tres",en:"Three"},{es:"10",en:"10"}],
+          [{es:"Rey",en:"King"},{es:"4",en:"4"}],
+          [{es:"Caballo",en:"Knight"},{es:"3",en:"3"}],
+          [{es:"Sota",en:"Jack"},{es:"2",en:"2"}],
+          [{es:"Las demás",en:"All others"},{es:"0",en:"0"}]
+        ]},
+        { title:{es:"Fuerza de las cartas", en:"Card strength"}, rows:[
+          [{es:"De mayor a menor",en:"High to low"},{es:"As, 3, Rey, Caballo, Sota, 7, 6, 5, 4, 2",en:"Ace, 3, King, Knight, Jack, 7, 6, 5, 4, 2"}]
+        ]}
+      ],
+      party:{ es:"Cada vez que pierdes un As o un 3 en una baza, bebes un sorbo.", en:"Every time you lose an Ace or a 3 in a trick, take a sip." }
+    },
+
+    { id:"chinchon", minPlayers:2, maxPlayers:4, time:30, difficulty:"medium", suit:"♥", deck:"es", score:{mode:"low", target:100},
+      name:{ es:"Chinchón", en:"Chinchón" },
+      tagline:{ es:"Forma tríos y escaleras con 7 cartas y cierra antes de sumar 100.", en:"Form sets and runs with 7 cards and close before reaching 100." },
+      goal:{ es:"Cerrar la mano con pocas cartas sueltas y terminar con menos puntos que los demás.", en:"Close the hand with few loose cards and finish with fewer points than the others." },
+      material:{ es:"Baraja española de 40 cartas. Papel y lápiz para los puntos.", en:"A 40-card Spanish deck. Pen and paper for scores." },
+      setup:{
+        es:["Reparte 7 cartas a cada jugador.","Pon el resto como mazo y voltea una carta al lado para iniciar el descarte."],
+        en:["Deal 7 cards to each player.","Place the rest as the draw pile and flip one card beside it to start the discard pile."]
+      },
+      play:{
+        es:["En tu turno, roba del mazo o del descarte y al final descarta una carta: siempre te quedas con 7.","Combinaciones válidas: tríos o cuartetos del mismo número, o escaleras de 3 o más cartas seguidas del mismo palo.","Cierras la mano cuando tus cartas sueltas suman 5 puntos o menos (acuerden este límite antes de empezar).","Al cerrar, todos suman como penalización el valor de sus cartas sueltas. Si cierras sin cartas sueltas, restas 10.","Chinchón: una escalera de 7 cartas del mismo palo gana la partida al instante.","La partida termina cuando alguien llega a 100 puntos o más; gana quien tenga menos."],
+        en:["On your turn, draw from the pile or the discard and finish by discarding one card: you always keep 7.","Valid melds: sets of 3 or 4 of the same rank, or runs of 3 or more consecutive cards of the same suit.","You close the hand when your loose cards total 5 points or less (agree on this limit before you start).","When someone closes, everyone adds the value of their loose cards as penalty points. If you close with no loose cards, you subtract 10.","Chinchón: a 7-card run in one suit wins the game on the spot.","The game ends when someone reaches 100 points or more; the lowest score wins."]
+      },
+      ref:[{ title:{es:"Valor de las cartas", en:"Card values"}, rows:[
+        [{es:"As",en:"Ace"},{es:"1",en:"1"}],
+        [{es:"2 a 7",en:"2 to 7"},{es:"su número",en:"face value"}],
+        [{es:"Sota",en:"Jack"},{es:"10",en:"10"}],
+        [{es:"Caballo",en:"Knight"},{es:"11",en:"11"}],
+        [{es:"Rey",en:"King"},{es:"12",en:"12"}]
+      ]}],
+      party:{ es:"Quien suma más puntos sueltos al cerrar la mano bebe un sorbo.", en:"Whoever has the most loose points when the hand closes takes a sip." }
+    },
+
+    { id:"sieteymedio", minPlayers:2, maxPlayers:8, time:15, difficulty:"easy", suit:"♣", deck:"es",
+      name:{ es:"Siete y medio", en:"Sevens and a Half" },
+      tagline:{ es:"Pide cartas y acércate a 7½ sin pasarte.", en:"Draw cards and get as close to 7½ as you can without going over." },
+      goal:{ es:"Sumar lo más cerca posible de 7½ sin pasarte.", en:"Get as close to 7½ as possible without going over." },
+      material:{ es:"Baraja española de 40 cartas (o una inglesa sin 8, 9 ni 10). Fichas o monedas.", en:"A 40-card Spanish deck (or a standard deck without 8s, 9s and 10s). Chips or coins." },
+      setup:{
+        es:["Elige un banquero, que reparte. Los demás apuestan antes de recibir carta.","Cada jugador recibe una carta boca abajo, y el banquero también.","Valores: el As vale 1, del 2 al 7 su número, y las figuras (sota, caballo y rey) valen ½."],
+        en:["Choose a banker, who deals. Everyone else bets before getting a card.","Each player gets one card face-down, and so does the banker.","Values: Ace is 1, 2 to 7 count as their number, and face cards (jack, knight, king) are worth ½."]
+      },
+      play:{
+        es:["Empezando a la derecha del banquero, cada jugador mira su carta y pide más (boca arriba) o se planta.","Si pasas de 7½, te quemas y pierdes tu apuesta.","Después de todos, el banquero muestra su carta y puede pedir las que quiera.","Si el banquero se quema, paga a todos los que no se quemaron.","Si no, cobra a quienes tengan lo mismo o menos que él y paga a quienes tengan más. El banquero gana los empates.","Un 7½ con solo dos cartas (un 7 y una figura) paga doble y te da el banco."],
+        en:["Starting to the banker's right, each player looks at their card and asks for more (face-up) or stands.","If you go over 7½, you bust and lose your bet.","After everyone, the banker reveals their card and may draw as many as they like.","If the banker busts, they pay everyone who didn't bust.","Otherwise they collect from players with the same or less and pay players with more. The banker wins ties.","A 7½ made with just two cards (a 7 and a face card) pays double and gives you the bank."]
+      },
+      ref:[{ title:{es:"Valor de las cartas", en:"Card values"}, rows:[
+        [{es:"As",en:"Ace"},{es:"1",en:"1"}],
+        [{es:"2 a 7",en:"2 to 7"},{es:"su número",en:"face value"}],
+        [{es:"Sota, caballo, rey",en:"Jack, knight, king"},{es:"½",en:"½"}]
+      ]}],
+      party:{ es:"Quien se quema bebe un sorbo.", en:"Whoever busts takes a sip." }
+    },
+
+    { id:"solitario", minPlayers:1, maxPlayers:1, time:15, difficulty:"easy", suit:"♠", deck:"en",
+      name:{ es:"Solitario", en:"Solitaire" },
+      tagline:{ es:"El clásico para cuando estás solo: ordena las cartas por palo, del As al Rey.", en:"The classic for when you're on your own: sort cards by suit, Ace to King." },
+      goal:{ es:"Pasar las 52 cartas a las cuatro bases, del As al Rey.", en:"Move all 52 cards to the four foundations, Ace to King." },
+      material:{ es:"1 baraja inglesa sin jokers y una mesa plana.", en:"1 standard deck, no jokers, and a flat table." },
+      setup:{
+        es:["Arma 7 columnas: la primera con 1 carta, la segunda con 2, y así hasta 7 (28 cartas). Solo la carta de arriba de cada columna va boca arriba.","El resto de las cartas es la reserva, boca abajo.","Arriba quedan 4 espacios para las bases, una por palo."],
+        en:["Lay out 7 columns: the first with 1 card, the second with 2, and so on up to 7 (28 cards). Only the top card of each column is face-up.","The remaining cards are the stock, face-down.","Leave 4 spaces above for the foundations, one per suit."]
+      },
+      play:{
+        es:["Construye las columnas en orden descendente alternando colores (un 5 negro sobre un 6 rojo). Puedes mover varias cartas boca arriba juntas.","Cuando una columna queda sin cartas boca arriba, voltea la de abajo.","Solo un Rey (o una secuencia que empiece con Rey) puede ocupar una columna vacía.","Voltea cartas de la reserva de 1 en 1 o de 3 en 3 (decide antes) y juégalas en las columnas o en las bases.","Lleva los Ases a las bases y sube cada palo en orden: A, 2, 3… hasta K.","Ganas cuando los cuatro palos están completos en las bases."],
+        en:["Build the columns in descending order, alternating colors (a black 5 on a red 6). You can move several face-up cards together.","When a column has no face-up cards left, turn over the one beneath.","Only a King (or a sequence starting with a King) can fill an empty column.","Turn over stock cards 1 at a time or 3 at a time (decide beforehand) and play them onto the columns or the foundations.","Move Aces to the foundations and build each suit up in order: A, 2, 3… to K.","You win when all four suits are complete on the foundations."]
+      },
+      party:{ es:"Bebe un sorbo cada vez que recorres toda la reserva sin poder jugar ninguna carta.", en:"Take a sip every time you go through the whole stock without playing a single card." }
+    }
+  ];
+
+  const GAMES = GAMES_BASE.map(g => Object.assign({}, g, EXTRAS[g.id] || {})).concat(GAMES_NEW);
+
+  // ---------------------------------------------------------------
+  // CONSTANTES Y TEMAS
+  // ---------------------------------------------------------------
+  const VERSION = "1.4";
+  const THEMES = [
+    { id:"fieltro",    key:"themeFieltro", desc:"themeFieltroD",    light:false },
+    { id:"papel",      key:"themePapel", desc:"themePapelD",      light:true  },
+    { id:"medianoche", key:"themeMedianoche", desc:"themeMedianocheD", light:false },
+    { id:"terracota",  key:"themeTerracota", desc:"themeTerracotaD",  light:true  },
+    { id:"neon",       key:"themeNeon", desc:"themeNeonD",       light:false },
+    { id:"brutal",     key:"themeBrutal", desc:"themeBrutalD",     light:true  }
+  ];
+  const TIME_OPTS = [10, 15, 20, 30, 45, 0];   // 0 = sin límite (va al final)
+  const MAX_PLAYERS = 10;
+  const SUIT_ICON = { "♠":"spade", "♥":"heart", "♦":"diamond", "♣":"club" };
+
+  // ---------------------------------------------------------------
+  // UTILIDADES
+  // ---------------------------------------------------------------
+  const SVGNS = "http://www.w3.org/2000/svg";
+  const XLINK = "http://www.w3.org/1999/xlink";
+  const $ = (sel, root) => (root || document).querySelector(sel);
+  const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+
+  function icon(name, cls){
+    const s = document.createElementNS(SVGNS, "svg");
+    s.setAttribute("class", "ic" + (cls ? " " + cls : ""));
+    s.setAttribute("aria-hidden", "true");
+    const u = document.createElementNS(SVGNS, "use");
+    u.setAttribute("href", "#i-" + name);
+    u.setAttributeNS(XLINK, "xlink:href", "#i-" + name);
+    s.appendChild(u);
+    return s;
+  }
+
+  // Constructor de elementos: nunca usa innerHTML, así el texto del usuario es siempre texto.
+  function h(tag, props){
+    const el = document.createElement(tag);
+    if(props){
+      for(const k in props){
+        const v = props[k];
+        if(v == null || v === false) continue;
+        if(k === "class") el.className = v;
+        else if(k === "text") el.textContent = v;
+        else if(k.slice(0,2) === "on") el.addEventListener(k.slice(2), v);
+        else if(v === true) el.setAttribute(k, "");
+        else el.setAttribute(k, v);
+      }
+    }
+    for(let i = 2; i < arguments.length; i++){
+      const kids = [].concat(arguments[i]);
+      for(const kid of kids){
+        if(kid == null || kid === false) continue;
+        el.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+      }
+    }
+    return el;
+  }
+
+  const LS = {
+    get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } },
+    set(k, v){ try{ localStorage.setItem(k, v); }catch(e){ /* sin almacenamiento */ } },
+    json(k, def){ const raw = LS.get(k); if(raw == null) return def; try{ return JSON.parse(raw); }catch(e){ return def; } }
+  };
+
+  function norm(s){ return String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+  function shuffle(arr){
+    const a = arr.slice();
+    for(let i = a.length - 1; i > 0; i--){
+      const j = Math.floor(Math.random() * (i + 1));
+      const t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  const byId = id => GAMES.find(g => g.id === id);
+
+  // ---------------------------------------------------------------
+  // ESTADO Y PERSISTENCIA
+  // ---------------------------------------------------------------
+  const state = {
+    lang:"es", theme:"fieltro", party:false,
+    favs:new Set(), rules:{},
+    filters:{ players:0, time:0, diff:"any", deck:"any", favOnly:false },
+    filtersOpen:false,
+    tab:"deck", detailId:null, search:"", listDirty:false, sheetOpen:false, dealing:false, pendingRound:null, storeOpen:false,
+    deck:{ perm:[], index:0, flipped:false },
+    score:null
+  };
+
+  const T = (key, vars) => {
+    let s = (STRINGS[state.lang] && STRINGS[state.lang][key]);
+    if(s == null) s = STRINGS.es[key];
+    if(s == null) return key;
+    if(vars) s = s.replace(/\{(\w+)\}/g, (m, k) => (vars[k] != null ? vars[k] : m));
+    return s;
+  };
+  const tg = (g, f) => { const v = g[f]; return v ? (v[state.lang] || v.es || "") : ""; };
+
+  // Los datos de la versión anterior ("Mazo") se copian la primera vez.
+  function migrate(){
+    [["mazo_lang","onedeck_lang"], ["mazo_favorites","onedeck_favs"], ["mazo_house_rules","onedeck_rules"]].forEach(pair => {
+      if(LS.get(pair[1]) == null && LS.get(pair[0]) != null) LS.set(pair[1], LS.get(pair[0]));
+    });
+  }
+
+  function defaultScore(){ return { players:[{name:""},{name:""},{name:""},{name:""}], rounds:[], mode:"low", target:0, dealer:-1 }; }
+  function sanitizeScore(s){
+    if(!s || !Array.isArray(s.players) || s.players.length < 2 || s.players.length > MAX_PLAYERS) return defaultScore();
+    const players = s.players.map(p => ({ name: (p && typeof p.name === "string") ? p.name.slice(0, 24) : "" }));
+    const rounds = (Array.isArray(s.rounds) ? s.rounds : []).map(r => players.map((_, i) => {
+      const v = Array.isArray(r) ? r[i] : null;
+      return (typeof v === "number" && isFinite(v)) ? v : null;
+    }));
+    return {
+      players, rounds,
+      mode: s.mode === "high" ? "high" : "low",
+      target: (typeof s.target === "number" && s.target > 0) ? Math.floor(s.target) : 0,
+      dealer: (Number.isInteger(s.dealer) && s.dealer >= 0 && s.dealer < players.length) ? s.dealer : -1
+    };
+  }
+
+  function loadAll(){
+    migrate();
+    const l = LS.get("onedeck_lang"); state.lang = (l === "en" || l === "es") ? l : "es";
+    const th = LS.get("onedeck_theme"); state.theme = THEMES.some(x => x.id === th) ? th : "fieltro";
+    state.party = LS.get("onedeck_party") === "1";
+    const favs = LS.json("onedeck_favs", []); state.favs = new Set(Array.isArray(favs) ? favs.filter(x => typeof x === "string") : []);
+    const rules = LS.json("onedeck_rules", {}); state.rules = (rules && typeof rules === "object" && !Array.isArray(rules)) ? rules : {};
+    // Los filtros no se recuerdan: la app siempre abre sin filtros y con el panel cerrado.
+    state.score = sanitizeScore(LS.json("onedeck_score", null));
+    state.deck.perm = shuffle(GAMES.map(g => g.id));
+  }
+  const saveLang = () => LS.set("onedeck_lang", state.lang);
+  const saveTheme = () => LS.set("onedeck_theme", state.theme);
+  const saveParty = () => LS.set("onedeck_party", state.party ? "1" : "0");
+  const saveFavs = () => LS.set("onedeck_favs", JSON.stringify([...state.favs]));
+  const saveRules = () => LS.set("onedeck_rules", JSON.stringify(state.rules));
+  const saveScore = () => LS.set("onedeck_score", JSON.stringify(state.score));
+
+  // ---------------------------------------------------------------
+  // FILTROS
+  // ---------------------------------------------------------------
+  function matches(g){
+    const f = state.filters;
+    if(f.players && !(f.players >= g.minPlayers && f.players <= g.maxPlayers)) return false;
+    if(f.time && g.time > f.time) return false;
+    if(f.diff !== "any" && g.difficulty !== f.diff) return false;
+    if(f.deck !== "any" && g.deck !== f.deck) return false;
+    if(f.favOnly && !state.favs.has(g.id)) return false;
+    return true;
+  }
+  function isFiltered(){
+    const f = state.filters;
+    return !!(f.players || f.time || f.diff !== "any" || f.deck !== "any" || f.favOnly);
+  }
+  function clearFilters(){
+    state.filters = { players:0, time:0, diff:"any", deck:"any", favOnly:false };
+    onFiltersChanged();
+  }
+  function onFiltersChanged(){
+    renderFilters();
+    if(state.tab === "games") renderList();
+    if(state.tab === "deck") renderDeck();
+  }
+
+  const filtersEl = h("div", { class:"filters", id:"filters" });
+
+  // Jugadores y tiempo: un botón que abre una hoja con todas las opciones a la vista.
+  function pickerText(kind){
+    const f = state.filters;
+    if(kind === "players") return f.players ? (f.players === 1 ? T("playersPickOne") : T("playersPick", { n:f.players })) : T("anyPlayers");
+    return f.time ? T("timeUpTo", { n:f.time }) : T("anyTime");
+  }
+  function pickerNode(kind){
+    const name = T(kind), val = pickerText(kind);
+    const active = kind === "players" ? state.filters.players > 0 : state.filters.time > 0;
+    return h("button", { type:"button", class:"picker" + (active ? " on" : ""), "aria-haspopup":"dialog", "aria-label":name + ": " + val, onclick:() => openPickSheet(kind) },
+      icon(kind === "players" ? "users" : "clock", "sm"),
+      h("span", { class:"pk-text", text:val }),
+      icon("chev-d", "sm")
+    );
+  }
+  function openPickSheet(kind){
+    const f = state.filters;
+    const opts = kind === "players"
+      ? Array.from({ length:MAX_PLAYERS + 1 }, (_, i) => ({ v:i, label:i ? String(i) : T("anyPlayers") }))
+      : [0].concat(TIME_OPTS.filter(Boolean)).map(v => ({ v, label:v ? T("minutes", { n:v }) : T("anyTime") }));
+    const cur = kind === "players" ? f.players : f.time;
+    openSheet([
+      h("h3", { text:T(kind === "players" ? "pickPlayers" : "pickTime") }),
+      h("p", { text:T(kind === "players" ? "pickPlayersHint" : "pickTimeHint") }),
+      h("div", { class:"opt-grid " + (kind === "players" ? "c5" : "c3"), role:"group" }, opts.map(o =>
+        h("button", { type:"button", class:"opt", "aria-pressed":String(o.v === cur),
+          onclick:() => { if(kind === "players") f.players = o.v; else f.time = o.v; closeSheet(); onFiltersChanged(); }, text:o.label })
+      )),
+      h("div", { class:"sheet-actions" }, h("button", { type:"button", class:"btn", onclick:closeSheet, text:T("cancel") }))
+    ]);
+  }
+
+  function chipNode(label, pressed, onclick){
+    return h("button", { type:"button", class:"chip", "aria-pressed":String(!!pressed), onclick }, label);
+  }
+
+  function countText(){
+    const n = GAMES.filter(matches).length, t = GAMES.length;
+    return n === t ? T("countAll", { t }) : T("countSome", { n, t });
+  }
+
+  function renderFilters(){
+    const f = state.filters;
+    const n = GAMES.filter(matches).length, t = GAMES.length;
+    const sumParts = [];
+    if(f.players) sumParts.push(T("sumPlayers", { n:f.players }));
+    if(f.time) sumParts.push(T("sumTime", { n:f.time }));
+    if(isFiltered()) sumParts.push(T("countShort", { n, t })); else sumParts.push(countText());
+    filtersEl.className = "filters" + (state.filtersOpen ? "" : " closed");
+    filtersEl.replaceChildren(
+      h("button", { type:"button", class:"f-head", "aria-expanded":String(state.filtersOpen), "aria-label":T("filtersToggle"),
+          onclick:() => { state.filtersOpen = !state.filtersOpen; renderFilters(); } },
+        h("span", { class:"f-title" }, icon("funnel"), T("filtersTitle")),
+        h("span", { class:"f-sum", text:sumParts.join(" · ") }),
+        icon("chev-d", "f-caret")
+      ),
+      h("div", { class:"f-body" },
+        h("div", { class:"f-pickers" }, pickerNode("players"), pickerNode("time")),
+        h("div", { class:"chips" },
+          chipNode(T("chipFavs"), f.favOnly, () => { f.favOnly = !f.favOnly; onFiltersChanged(); }),
+          chipNode(T("chipEasy"), f.diff === "easy", () => { f.diff = f.diff === "easy" ? "any" : "easy"; onFiltersChanged(); }),
+          chipNode(T("chipMedium"), f.diff === "medium", () => { f.diff = f.diff === "medium" ? "any" : "medium"; onFiltersChanged(); }),
+          chipNode(T("chipDeckEn"), f.deck === "en", () => { f.deck = f.deck === "en" ? "any" : "en"; onFiltersChanged(); }),
+          chipNode(T("chipDeckEs"), f.deck === "es", () => { f.deck = f.deck === "es" ? "any" : "es"; onFiltersChanged(); })
+        ),
+        isFiltered() ? h("div", { class:"f-foot" },
+          h("span", {}, h("b", { text:countText() })),
+          h("button", { type:"button", class:"btn text", onclick:clearFilters, text:T("clearFilters") })
+        ) : null
+      )
+    );
+  }
+
+  // ---------------------------------------------------------------
+  // PIEZAS COMUNES DE LAS FICHAS
+  // ---------------------------------------------------------------
+  function playersText(g){
+    if(g.minPlayers === g.maxPlayers) return g.minPlayers === 1 ? T("playersOne") : T("playersN", { n:g.minPlayers });
+    return T("playersRange", { a:g.minPlayers, b:g.maxPlayers });
+  }
+  function metaBits(g){
+    const bits = [
+      h("span", {}, icon("users", "sm"), playersText(g)),
+      h("span", {}, icon("clock", "sm"), T("minutes", { n:g.time })),
+      h("span", {}, h("i", { class:"dot " + g.difficulty }), T(g.difficulty === "easy" ? "diffEasy" : "diffMedium"))
+    ];
+    if(g.deck === "es") bits.push(h("span", { class:"badge", text:T("deckEs") }));
+    return bits;
+  }
+  function suitTile(g){
+    const red = g.suit === "♥" || g.suit === "♦";
+    return h("span", { class:"tile " + (red ? "red" : "black") }, icon(SUIT_ICON[g.suit] || "spade"));
+  }
+  function favButton(g, cls){
+    const on = state.favs.has(g.id);
+    return h("button", { type:"button", class:cls + (on ? " on" : ""), "data-fav":g.id, "aria-pressed":String(on),
+      "aria-label":T(on ? "favRemove" : "favAdd"),
+      onclick:(e) => { e.stopPropagation(); toggleFav(g.id); } }, icon("star"));
+  }
+  function toggleFav(id){
+    if(state.favs.has(id)) state.favs.delete(id); else state.favs.add(id);
+    saveFavs();
+    const on = state.favs.has(id);
+    $$('[data-fav="' + id + '"]').forEach(b => {
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", String(on));
+      b.setAttribute("aria-label", T(on ? "favRemove" : "favAdd"));
+    });
+    if(state.filters.favOnly){ onFiltersChanged(); }
+    else if(state.tab === "games" && !state.detailId){ renderList(); }
+    else{ state.listDirty = true; }
+  }
+
+  // ---------------------------------------------------------------
+  // LISTA DE JUEGOS
+  // ---------------------------------------------------------------
+  function renderList(){
+    state.listDirty = false;
+    const screen = $("#screen-games");
+    const keep = screen.scrollTop;
+    const q = norm(state.search.trim());
+    let list = GAMES.filter(matches);
+    if(q) list = list.filter(g => norm(tg(g, "name") + " " + tg(g, "tagline")).indexOf(q) >= 0);
+    list.sort((a, b) => {
+      const fa = state.favs.has(a.id) ? 0 : 1, fb = state.favs.has(b.id) ? 0 : 1;
+      return fa - fb || tg(a, "name").localeCompare(tg(b, "name"), state.lang);
+    });
+    const ul = $("#gameList");
+    ul.replaceChildren(...list.map(g =>
+      h("li", { class:"row-wrap" },
+        h("button", { type:"button", class:"row", onclick:() => openDetail(g.id) },
+          suitTile(g),
+          h("span", { class:"row-main" },
+            h("span", { class:"row-title", text:tg(g, "name") }),
+            h("span", { class:"row-sub", text:tg(g, "tagline") }),
+            h("span", { class:"meta" }, metaBits(g))
+          )
+        ),
+        favButton(g, "star")
+      )
+    ));
+    const empty = $("#listEmpty");
+    empty.hidden = list.length > 0;
+    if(!list.length){
+      const favMode = state.filters.favOnly && !state.favs.size && !q;
+      empty.replaceChildren(
+        h("h3", { text:T(favMode ? "noFavTitle" : "noMatchTitle") }),
+        h("p", { text:T(favMode ? "noFavBody" : "noMatchBody") }),
+        (isFiltered() || q) ? h("button", { type:"button", class:"btn", onclick:() => { state.search = ""; $("#searchInput").value = ""; clearFilters(); renderSearchUI(); }, text:T("clearFilters") }) : null
+      );
+    }
+    $("#searchClear").hidden = !state.search;
+    screen.scrollTop = keep;
+  }
+  function renderSearchUI(){ $("#searchClear").hidden = !state.search; }
+
+  // ---------------------------------------------------------------
+  // REGLAS (se usan en la pantalla de detalle y en el reverso de la carta)
+  // ---------------------------------------------------------------
+  function section(label, content){
+    return h("div", {}, h("div", { class:"sec-label", text:label }), content);
+  }
+  function mountRules(box, g, scroller){
+    const keep = scroller ? scroller.scrollTop : 0;
+    const again = () => mountRules(box, g, scroller);
+    const nodes = [];
+
+    nodes.push(h("div", { class:"meta" }, metaBits(g)));
+    nodes.push(h("dl", { class:"facts" },
+      h("div", { class:"fact" }, h("dt", { text:T("goal") }), h("dd", { text:tg(g, "goal") })),
+      h("div", { class:"fact" }, h("dt", { text:T("material") }), h("dd", { text:tg(g, "material") }))
+    ));
+
+    nodes.push(h("div", { class:"party-row" },
+      h("div", { class:"txt" }, h("b", { text:T("partyMode") }), h("small", { text:T("partyHint") })),
+      h("button", { type:"button", class:"switch", role:"switch", "aria-checked":String(state.party), "aria-label":T("partyMode"),
+        onclick:() => { state.party = !state.party; saveParty(); again(); } })
+    ));
+    if(state.party && g.party) nodes.push(h("p", { class:"party-note", text:tg(g, "party") }));
+
+    const setup = (g.setup[state.lang] || g.setup.es);
+    const play = (g.play[state.lang] || g.play.es);
+    nodes.push(section(T("setup"), h("ul", { class:"steps bullets" }, setup.map(s => h("li", { text:s })))));
+    nodes.push(section(T("howToPlay"), h("ol", { class:"steps" }, play.map(s => h("li", { text:s })))));
+
+    (g.ref || []).forEach(r => {
+      nodes.push(section(tg(r, "title"), h("table", { class:"ref" }, h("tbody", {},
+        r.rows.map(row => h("tr", {}, h("td", { text:row[0][state.lang] || row[0].es }), h("td", { text:row[1][state.lang] || row[1].es })))
+      ))));
+    });
+
+    if(g.score){
+      nodes.push(h("button", { type:"button", class:"btn block", onclick:() => openScoreFor(g) }, icon("score"), T("openScore")));
+    }
+
+    // Reglas de la casa
+    const mine = Array.isArray(state.rules[g.id]) ? state.rules[g.id] : [];
+    const ta = h("textarea", { class:"ta", rows:"2", maxlength:"300", placeholder:T("houseRulePlaceholder"), "aria-label":T("houseRules") });
+    const add = () => {
+      const v = ta.value.trim();
+      if(!v){ ta.focus(); return; }
+      if(!Array.isArray(state.rules[g.id])) state.rules[g.id] = [];
+      state.rules[g.id].push(v);
+      saveRules(); again();
+    };
+    ta.addEventListener("keydown", e => { if(e.key === "Enter" && !e.shiftKey){ e.preventDefault(); add(); } });
+    nodes.push(section(T("houseRules"), h("div", {},
+      mine.length
+        ? h("ul", { class:"house-list" }, mine.map((r, i) => h("li", { class:"house-item" },
+            h("span", { text:r }),
+            h("button", { type:"button", class:"icon-btn small", "aria-label":T("houseRuleDelete"),
+              onclick:() => { state.rules[g.id].splice(i, 1); if(!state.rules[g.id].length) delete state.rules[g.id]; saveRules(); again(); } }, icon("trash", "sm"))
+          )))
+        : h("p", { class:"house-empty", text:T("houseRuleEmpty") }),
+      h("div", { class:"house-form" }, ta, h("button", { type:"button", class:"btn", onclick:add, text:T("houseRuleAdd") }))
+    )));
+
+    box.replaceChildren(...nodes);
+    if(scroller) scroller.scrollTop = keep;
+  }
+
+  // ---------------------------------------------------------------
+  // PANTALLA DE DETALLE (desde la lista)
+  // ---------------------------------------------------------------
+  function openDetail(id){
+    const g = byId(id); if(!g) return;
+    closeStore();
+    state.detailId = id;
+    const scr = $("#screen-detail");
+    const box = h("div", { class:"rules" });
+    scr.replaceChildren(
+      h("div", { class:"detail-head" },
+        h("button", { type:"button", class:"icon-btn", "aria-label":T("back"), onclick:() => { closeDetail(); } }, icon("back")),
+        h("h2", { text:tg(g, "name") }),
+        favButton(g, "icon-btn star-inline")
+      ),
+      box
+    );
+    mountRules(box, g, scr);
+    scr.hidden = false;
+    scr.scrollTop = 0;
+  }
+  function closeDetail(){
+    if(!state.detailId) return false;
+    state.detailId = null;
+    const scr = $("#screen-detail");
+    scr.hidden = true; scr.replaceChildren();
+    if(state.listDirty && state.tab === "games") renderList();
+    return true;
+  }
+
+  // ---------------------------------------------------------------
+  // TIENDA DE APARIENCIAS (botón de la esquina superior derecha)
+  // ---------------------------------------------------------------
+  function themeCard(th){
+    const on = state.theme === th.id;
+    return h("button", { type:"button", class:"theme-opt", "aria-pressed":String(on), "aria-label":T(th.key) + (on ? " · " + T("themeInUse") : ""), onclick:() => setTheme(th.id) },
+      h("div", { class:"theme-card", "data-theme":th.id },
+        h("div", { class:"tc-bar" }, h("i"), h("i"), h("i")),
+        h("div", { class:"tc-body" },
+          h("div", { class:"tc-aa", text:"Aa" }),
+          h("div", { class:"tc-rows" }, h("i"), h("i")),
+          h("div", { class:"tc-pill" })
+        )
+      ),
+      h("div", { class:"theme-name" }, h("span", { text:T(th.key) }), on ? icon("check") : null),
+      h("div", { class:"theme-desc", text:T(th.desc) }),
+      h("div", { class:"theme-state" + (on ? " on" : ""), text:on ? T("themeInUse") : T("themeUse") })
+    );
+  }
+  function renderStore(){
+    const scr = $("#screen-store");
+    const keep = scr.scrollTop;
+    scr.replaceChildren(
+      h("div", { class:"detail-head" },
+        h("button", { type:"button", class:"icon-btn", "aria-label":T("back"), onclick:closeStore }, icon("back")),
+        h("h2", { text:T("storeTitle") })
+      ),
+      h("div", { class:"store" },
+        h("p", { class:"store-intro", text:T("storeIntro") }),
+        h("div", { class:"themes", role:"group", "aria-label":T("theme") }, THEMES.map(themeCard))
+      )
+    );
+    scr.scrollTop = keep;
+  }
+  function openStore(){
+    if(state.storeOpen){ closeStore(); return; }
+    closeSheet(); closeDetail();
+    state.storeOpen = true;
+    renderStore();
+    const scr = $("#screen-store"); scr.hidden = false; scr.scrollTop = 0;
+    $("#storeBtn").setAttribute("aria-pressed", "true");
+  }
+  function closeStore(){
+    if(!state.storeOpen) return false;
+    state.storeOpen = false;
+    const scr = $("#screen-store"); scr.hidden = true; scr.replaceChildren();
+    $("#storeBtn").setAttribute("aria-pressed", "false");
+    return true;
+  }
+
+  // ---------------------------------------------------------------
+  // MAZO
+  // ---------------------------------------------------------------
+  function deckList(){
+    const ok = new Set(GAMES.filter(matches).map(g => g.id));
+    return state.deck.perm.filter(id => ok.has(id)).map(byId);
+  }
+  function reshuffle(){
+    state.deck.perm = shuffle(GAMES.map(g => g.id));
+    state.deck.index = 0; state.deck.flipped = false;
+  }
+  // how = "swipe": la ficha ya salió volando con el dedo, la nueva solo aparece. Con las flechas entra desde su lado.
+  function advance(dir, how){
+    const list = deckList(); if(!list.length) return;
+    state.deck.index = (state.deck.index + dir + list.length) % list.length;
+    state.deck.flipped = false;
+    renderDeck(how === "swipe" ? true : (dir > 0 ? "next" : "prev"));
+  }
+
+  function buildFront(g, flipFn){
+    return h("article", { class:"face front", "aria-label":tg(g, "name") },
+      h("div", { class:"face-top" }, suitTile(g), favButton(g, "sq")),
+      h("div", { class:"face-mid" },
+        h("div", {},
+          h("h2", { class:"card-title", text:tg(g, "name") }),
+          h("p", { class:"card-tag", text:tg(g, "tagline") })
+        ),
+        h("dl", { class:"facts" },
+          h("div", { class:"fact" }, h("dt", { text:T("goal") }), h("dd", { text:tg(g, "goal") })),
+          h("div", { class:"fact" }, h("dt", { text:T("material") }), h("dd", { text:tg(g, "material") }))
+        )
+      ),
+      // Toda la carta se desplaza; la ficha y el botón se quedan pegados abajo.
+      h("div", { class:"face-foot" },
+        h("div", { class:"meta" }, metaBits(g)),
+        h("div", { class:"card-actions" }, h("button", { type:"button", class:"btn primary", onclick:flipFn }, icon("book"), T("viewRules")))
+      )
+    );
+  }
+
+  // Giro de la carta: gira hasta quedar de canto, cambia de cara y termina de girar.
+  // Solo hay transformación 3D mientras dura la animación; en reposo la carta es plana y se desplaza con normalidad.
+  function flipAnim(el, swap, done){
+    const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if(reduce || !el.animate){ swap(); done(); return; }
+    const P = "perspective(1100px) ";
+    const out = el.animate([{ transform:P + "rotateY(0deg)" }, { transform:P + "rotateY(90deg)" }], { duration:170, easing:"ease-in", fill:"forwards" });
+    out.onfinish = () => {
+      swap();
+      const inn = el.animate([{ transform:P + "rotateY(-90deg)" }, { transform:P + "rotateY(0deg)" }], { duration:210, easing:"ease-out", fill:"backwards" });
+      out.onfinish = null; out.oncancel = null; out.cancel();
+      inn.onfinish = done; inn.oncancel = done;
+    };
+    out.oncancel = () => { swap(); done(); };
+  }
+
+  function renderDeck(enter){
+    const area = $("#deckArea");
+    const list = deckList();
+    if(!list.length){
+      area.replaceChildren(h("div", { class:"nothing" },
+        h("h3", { text:T("deckEmptyTitle") }), h("p", { text:T("deckEmptyBody") }),
+        h("button", { type:"button", class:"btn", onclick:clearFilters, text:T("clearFilters") })));
+      return;
+    }
+    if(state.deck.index >= list.length) state.deck.index = 0;
+    const g = list[state.deck.index];
+
+    const rulesBox = h("div", { class:"rules" });
+    const back = h("article", { class:"face back", "aria-label":T("viewRules") + " " + tg(g, "name") });
+    const card = h("div", { class:"dcard" + (enter === "next" ? " enter-r" : enter === "prev" ? " enter-l" : enter ? " enter" : "") });
+    let busy = false;
+
+    const turn = toBack => {
+      if(busy) return;
+      busy = true;
+      state.deck.flipped = toBack;
+      flipAnim(card, () => {
+        if(toBack){ mountRules(rulesBox, g, back); back.scrollTop = 0; card.replaceChildren(back); }
+        else card.replaceChildren(front);
+      }, () => { busy = false; });
+    };
+    const front = buildFront(g, () => turn(true));
+
+    back.append(
+      h("div", { class:"face-head" },
+        h("h2", { text:tg(g, "name") }),
+        h("button", { type:"button", class:"btn", onclick:() => turn(false), text:T("back") })
+      ),
+      rulesBox
+    );
+    if(state.deck.flipped){ mountRules(rulesBox, g, back); card.append(back); }
+    else card.append(front);
+    attachSwipe(card);
+
+    const multi = list.length > 1;
+    area.replaceChildren(
+      h("div", { class:"card-stack" }, card),
+      h("div", { class:"deck-nav" },
+        h("button", { type:"button", class:"nav-btn", "aria-label":T("prevGame"), disabled:!multi, onclick:() => advance(-1) }, icon("chev-r", "flip-l")),
+        h("span", { class:"progress", text:T("deckPosition", { i:state.deck.index + 1, n:list.length }) }),
+        h("button", { type:"button", class:"nav-btn", "aria-label":T("shuffle"), onclick:() => { reshuffle(); renderDeck(true); } }, icon("shuffle")),
+        h("button", { type:"button", class:"nav-btn", "aria-label":T("nextGame"), disabled:!multi, onclick:() => advance(1) }, icon("chev-r"))
+      )
+    );
+  }
+
+  // Deslizar: la captura del puntero solo empieza tras un arrastre horizontal,
+  // para no tragarse los toques de los botones de la carta.
+  function attachSwipe(card){
+    const THRESH = 90, START = 8;
+    let dragging = false, captured = false, pid = null, sx = 0, sy = 0, dx = 0;
+    card.addEventListener("pointerdown", e => {
+      if(state.deck.flipped || deckList().length < 2) return;
+      dragging = true; captured = false; pid = e.pointerId; sx = e.clientX; sy = e.clientY; dx = 0;
+    });
+    card.addEventListener("pointermove", e => {
+      if(!dragging) return;
+      const mx = e.clientX - sx, my = e.clientY - sy;
+      if(!captured){
+        if(Math.abs(mx) < START || Math.abs(mx) < Math.abs(my)) return;
+        captured = true; card.classList.remove("animating", "enter", "enter-r", "enter-l");
+        try{ card.setPointerCapture(pid); }catch(err){}
+      }
+      dx = mx;
+      card.style.transform = "translate(" + dx + "px," + (my * 0.12) + "px) rotate(" + (dx / 22) + "deg)";
+    });
+    function end(){
+      if(!dragging) return;
+      dragging = false;
+      if(!captured) return;
+      captured = false;
+      card.classList.add("animating");
+      if(Math.abs(dx) > THRESH){
+        const dir = dx > 0 ? 1 : -1;   // hacia la derecha avanza, hacia la izquierda retrocede
+        card.style.transform = "translate(" + (dx < 0 ? -480 : 480) + "px,0) rotate(" + (dx < 0 ? -16 : 16) + "deg)";
+        card.style.opacity = "0";
+        setTimeout(() => advance(dir, "swipe"), 230);
+      }else{
+        card.style.transform = "";
+      }
+    }
+    card.addEventListener("pointerup", end);
+    card.addEventListener("pointercancel", end);
+  }
+
+  // ---------------------------------------------------------------
+  // HOJAS INFERIORES
+  // ---------------------------------------------------------------
+  function openSheet(nodes){
+    const root = $("#sheetRoot");
+    root.replaceChildren(
+      h("div", { class:"sheet-backdrop", onclick:closeSheet }),
+      h("div", { class:"sheet", role:"dialog", "aria-modal":"true" }, nodes)
+    );
+    root.hidden = false; state.sheetOpen = true;
+  }
+  function closeSheet(){
+    if(!state.sheetOpen) return false;
+    state.sheetOpen = false;
+    const root = $("#sheetRoot"); root.hidden = true; root.replaceChildren();
+    // Si se cancela una ronda recién agregada y quedó vacía, se descarta.
+    if(state.pendingRound != null){
+      const i = state.pendingRound; state.pendingRound = null;
+      const r = state.score.rounds[i];
+      if(r && r.every(v => v == null)){
+        state.score.rounds.splice(i, 1); saveScore();
+        if(state.tab === "score") renderScore();
+      }
+    }
+    return true;
+  }
+  function confirmSheet(title, body, okLabel, onOk, danger){
+    openSheet([
+      h("h3", { text:title }),
+      body ? h("p", { text:body }) : null,
+      h("div", { class:"sheet-actions" },
+        h("button", { type:"button", class:"btn", onclick:closeSheet, text:T("cancel") }),
+        h("button", { type:"button", class:"btn " + (danger ? "danger" : "primary"), onclick:() => { closeSheet(); onOk(); }, text:okLabel })
+      )
+    ]);
+  }
+
+  // ---------------------------------------------------------------
+  // MARCADOR
+  // ---------------------------------------------------------------
+  const pname = i => state.score.players[i].name || T("playerN", { n:i + 1 });
+  function totals(){ return state.score.players.map((_, i) => state.score.rounds.reduce((s, r) => s + (r[i] || 0), 0)); }
+  function leaders(tots){
+    const sc = state.score;
+    if(!sc.rounds.some(r => r.some(v => v != null))) return [];
+    const best = sc.mode === "low" ? Math.min.apply(null, tots) : Math.max.apply(null, tots);
+    return tots.map((t, i) => t === best ? i : -1).filter(i => i >= 0);
+  }
+
+  let scoreCue = null;
+  // Si la celda a editar queda fuera de vista (muchos jugadores), la centra.
+  function revealCell(r, p){
+    const sc = $(".sscroll"); if(!sc) return;
+    const cell = $$(".sgrid .c")[r * state.score.players.length + p]; if(!cell) return;
+    const cr = cell.getBoundingClientRect(), sr = sc.getBoundingClientRect(), first = 36;
+    const left = cr.left - sr.left + sc.scrollLeft, right = left + cr.width;
+    if(left < sc.scrollLeft + first || right > sc.scrollLeft + sc.clientWidth){
+      sc.scrollLeft = Math.max(0, left - first - (sc.clientWidth - first - cr.width) / 2);
+    }
+    if(scoreCue) scoreCue();
+  }
+
+  function renderScore(){
+    const scr = $("#screen-score");
+    const keep = scr.scrollTop;
+    const prevX = ($(".sscroll") || { scrollLeft:0 }).scrollLeft;
+    const sc = state.score, n = sc.players.length;
+    const tots = totals(), lead = leaders(tots);
+
+    const banner = [];
+    if(lead.length){
+      const names = lead.map(pname).join(", ");
+      const reached = sc.target > 0 && tots.some(t => t >= sc.target);
+      banner.push(h("p", { class:"sbanner", text:reached ? T("targetReached", { target:sc.target, name:names }) : T("leading", { name:names }) }));
+    }
+
+    const cells = [h("div", { class:"corner" })];
+    sc.players.forEach((p, i) => {
+      cells.push(h("button", { type:"button", class:"hd" + (sc.dealer === i ? " dealer" : "") + (i === n - 1 ? " lc" : ""), onclick:() => openNameSheet(i) },
+        h("span", { class:"nm", text:pname(i) }), sc.dealer === i ? h("small", { text:T("dealerShort") }) : null));
+    });
+    cells.push(h("div", { class:"totl" }, T("total")));
+    tots.forEach((t, i) => cells.push(h("div", { class:"tot" + (lead.indexOf(i) >= 0 ? " lead" : "") + (i === n - 1 ? " lc" : ""), text:String(t) })));
+    sc.rounds.forEach((r, ri) => {
+      cells.push(h("div", { class:"rn", text:T("roundShort", { n:ri + 1 }) }));
+      r.forEach((v, pi) => cells.push(h("div", { class:(pi === n - 1 ? "lc" : "") + " c" },
+        h("button", { type:"button", class:"cell" + (v == null ? " blank" : ""), "aria-label":T("scoreFor", { name:pname(pi), r:ri + 1 }),
+          onclick:() => openKeypad(ri, pi), text:v == null ? "–" : String(v).replace("-", "−") }))));
+    });
+
+    // Cuando hay jugadores fuera de pantalla: sombra en el borde + aviso con flechas.
+    const scroller = h("div", { class:"sscroll" }, h("div", { class:"sgrid", style:"--n:" + n }, cells));
+    const wrap = h("div", { class:"sscroll-wrap" }, scroller);
+    const nudge = dir => scroller.scrollBy({ left:dir * Math.max(120, scroller.clientWidth * 0.55), behavior:"smooth" });
+    const btnL = h("button", { type:"button", class:"sq-btn", "aria-label":T("scrollLeft"), onclick:() => nudge(-1) }, icon("back"));
+    const btnR = h("button", { type:"button", class:"sq-btn", "aria-label":T("scrollRight"), onclick:() => nudge(1) }, icon("chev-r"));
+    const hint = h("div", { class:"scroll-hint", hidden:true },
+      h("span", { class:"sh-text" }, icon("chev-r", "sm"), T("scoreHint", { n })), btnL, btnR);
+    const cue = () => {
+      const max = scroller.scrollWidth - scroller.clientWidth, x = scroller.scrollLeft;
+      const over = max > 2, canR = over && x < max - 2, canL = over && x > 2;
+      wrap.classList.toggle("can-r", canR); wrap.classList.toggle("can-l", canL);
+      hint.hidden = !over; btnL.disabled = !canL; btnR.disabled = !canR;
+    };
+    scroller.addEventListener("scroll", cue, { passive:true });
+    scoreCue = cue;
+
+    scr.replaceChildren(h("div", { class:"score" },
+      h("h2", { class:"score-title", text:T("scoreTitle") }),
+      h("div", { class:"s-opts" },
+        h("span", { class:"lbl", text:T("winnerHas") }),
+        chipNode(T("fewest"), sc.mode === "low", () => { sc.mode = "low"; saveScore(); renderScore(); }),
+        chipNode(T("most"), sc.mode === "high", () => { sc.mode = "high"; saveScore(); renderScore(); }),
+        h("button", { type:"button", class:"chip", onclick:openTargetSheet }, icon("flag", "sm"), sc.target ? T("target") + " " + sc.target : T("noTarget"))
+      ),
+      banner,
+      wrap,
+      hint,
+      sc.rounds.length ? null : h("p", { class:"score-empty", text:T("scoreEmpty") }),
+      h("div", { class:"s-actions" },
+        h("button", { type:"button", class:"btn primary block", onclick:addRound }, icon("plus"), T("addRound")),
+        h("button", { type:"button", class:"btn", onclick:addPlayer, disabled:n >= MAX_PLAYERS }, icon("plus"), T("addPlayerShort")),
+        h("button", { type:"button", class:"btn", onclick:askNewGame, text:T("newGame") }),
+        h("button", { type:"button", class:"btn block", onclick:pickDealer, disabled:state.dealing }, icon("shuffle"), T("dealer")),
+        h("button", { type:"button", class:"btn danger block", onclick:askResetAll }, icon("trash", "sm"), T("resetScore"))
+      )
+    ));
+    scroller.scrollLeft = prevX;
+    cue(); requestAnimationFrame(cue);
+    if(document.fonts && document.fonts.ready) document.fonts.ready.then(cue);
+    scr.scrollTop = keep;
+  }
+  window.addEventListener("resize", () => { if(scoreCue) scoreCue(); });
+
+  function addRound(){
+    const sc = state.score;
+    sc.rounds.push(sc.players.map(() => null));
+    state.pendingRound = sc.rounds.length - 1;
+    saveScore(); renderScore();
+    openKeypad(sc.rounds.length - 1, 0);
+  }
+  function addPlayer(){
+    const sc = state.score;
+    if(sc.players.length >= MAX_PLAYERS) return;
+    sc.players.push({ name:"" });
+    sc.rounds.forEach(r => r.push(null));
+    saveScore(); renderScore();
+  }
+  function askResetAll(){
+    confirmSheet(T("confirmClearScoreTitle"), T("confirmResetBody"), T("resetBtn"), () => {
+      state.score = defaultScore(); saveScore(); renderScore();
+    }, true);
+  }
+  function askNewGame(){
+    confirmSheet(T("confirmNewTitle"), T("confirmNewBody"), T("start"), () => {
+      state.score.rounds = []; state.score.dealer = -1; saveScore(); renderScore();
+    });
+  }
+  function pickDealer(){
+    if(state.dealing) return;
+    const sc = state.score, n = sc.players.length;
+    const final = Math.floor(Math.random() * n);
+    const total = n * 2 + final;
+    state.dealing = true;
+    (function tick(k){
+      sc.dealer = k % n;
+      renderScore();
+      if(k < total) setTimeout(() => tick(k + 1), 60 + k * 11);
+      else { state.dealing = false; saveScore(); renderScore(); }
+    })(0);
+  }
+  function openScoreFor(g){
+    state.score.mode = g.score.mode;
+    state.score.target = g.score.target || 0;
+    saveScore();
+    closeDetail();
+    state.deck.flipped = false;
+    setTab("score");
+  }
+
+  function openNameSheet(i){
+    const sc = state.score;
+    const input = h("input", { class:"tx", type:"text", maxlength:"24", value:sc.players[i].name, placeholder:T("playerN", { n:i + 1 }), "aria-label":T("playerName") });
+    const save = () => {
+      const v = input.value.trim();
+      sc.players[i].name = v === T("playerN", { n:i + 1 }) ? "" : v;
+      saveScore(); closeSheet(); renderScore();
+    };
+    input.addEventListener("keydown", e => { if(e.key === "Enter"){ e.preventDefault(); save(); } });
+    openSheet([
+      h("h3", { text:T("playerName") }),
+      input,
+      h("div", { class:"sheet-actions" },
+        sc.players.length > 2 ? h("button", { type:"button", class:"btn danger", onclick:() => {
+          sc.players.splice(i, 1); sc.rounds.forEach(r => r.splice(i, 1));
+          if(sc.dealer === i) sc.dealer = -1; else if(sc.dealer > i) sc.dealer--;
+          saveScore(); closeSheet(); renderScore();
+        } }, icon("trash", "sm"), T("removePlayer")) : null,
+        h("button", { type:"button", class:"btn primary", onclick:save, text:T("save") })
+      )
+    ]);
+    setTimeout(() => { try{ input.focus(); input.select(); }catch(e){} }, 60);
+  }
+
+  function openKeypad(r, p){
+    const sc = state.score;
+    let neg = false, digits = "";
+    const cur = sc.rounds[r][p];
+    if(cur != null){ neg = cur < 0; digits = String(Math.abs(cur)); }
+    revealCell(r, p);
+    const disp = h("div", { class:"kp-display", "aria-live":"polite" });
+    const paint = () => {
+      disp.textContent = digits === "" ? (neg ? "−" : "–") : (neg ? "−" : "") + digits;
+      disp.classList.toggle("dim", digits === "");
+    };
+    const press = d => { if(digits.length >= 5) return; digits = digits === "0" ? d : digits + d; paint(); };
+    const key = (label, fn, aria) => h("button", { type:"button", "aria-label":aria || null, onclick:fn }, label);
+    const isLast = p >= sc.players.length - 1;
+    const commit = () => {
+      sc.rounds[r][p] = digits === "" ? null : (neg ? -1 : 1) * parseInt(digits, 10);
+      saveScore();
+    };
+    const pad = h("div", { class:"kp" },
+      [1,2,3,4,5,6,7,8,9].map(n => key(String(n), () => press(String(n)))),
+      key("±", () => { neg = !neg; paint(); }, T("keySign")),
+      key("0", () => press("0")),
+      key(icon("backspace"), () => { if(digits !== "") digits = digits.slice(0, -1); else neg = false; paint(); }, T("keyBackspace"))
+    );
+    paint();
+    openSheet([
+      h("h3", { text:T("scoreFor", { name:pname(p), r:r + 1 }) }),
+      disp, pad,
+      h("div", { class:"sheet-actions" },
+        h("button", { type:"button", class:"btn", onclick:closeSheet, text:T("keyCancel") }),
+        h("button", { type:"button", class:"btn primary", text:isLast ? T("keySave") : T("keyNext"), onclick:() => {
+          commit();
+          renderScore();
+          if(isLast) closeSheet(); else openKeypad(r, p + 1);
+        } })
+      )
+    ]);
+  }
+
+  function openTargetSheet(){
+    const sc = state.score;
+    let digits = sc.target ? String(sc.target) : "";
+    const disp = h("div", { class:"kp-display", "aria-live":"polite" });
+    const paint = () => { disp.textContent = digits === "" ? T("noTarget") : digits; disp.classList.toggle("dim", digits === ""); };
+    const press = d => { if(digits.length >= 5) return; digits = digits === "0" ? d : digits + d; paint(); };
+    const key = (label, fn, aria) => h("button", { type:"button", "aria-label":aria || null, onclick:fn }, label);
+    const pad = h("div", { class:"kp" },
+      [1,2,3,4,5,6,7,8,9].map(n => key(String(n), () => press(String(n)))),
+      key(icon("x"), () => { digits = ""; paint(); }, T("noTarget")),
+      key("0", () => press("0")),
+      key(icon("backspace"), () => { digits = digits.slice(0, -1); paint(); }, T("keyBackspace"))
+    );
+    paint();
+    openSheet([
+      h("h3", { text:T("setTarget") }), disp, pad,
+      h("div", { class:"sheet-actions" },
+        h("button", { type:"button", class:"btn", onclick:closeSheet, text:T("keyCancel") }),
+        h("button", { type:"button", class:"btn primary", text:T("keySave"), onclick:() => {
+          sc.target = digits === "" ? 0 : parseInt(digits, 10); saveScore(); closeSheet(); renderScore();
+        } })
+      )
+    ]);
+  }
+
+  // ---------------------------------------------------------------
+  // AJUSTES Y TEMAS
+  // ---------------------------------------------------------------
+  function applyTheme(id){
+    state.theme = id;
+    document.documentElement.setAttribute("data-theme", id);
+    const meta = $('meta[name="theme-color"]');
+    syncBars(meta);
+  }
+  function syncBars(meta){
+    try{
+      const cs = getComputedStyle(document.documentElement);
+      const sys = (cs.getPropertyValue("--sys") || "").trim() || "#0a2018";
+      if(meta) meta.setAttribute("content", sys);
+      const th = THEMES.find(x => x.id === state.theme);
+      if(window.AndroidBridge && typeof window.AndroidBridge.setBars === "function"){
+        window.AndroidBridge.setBars(sys, !!(th && th.light));
+      }
+    }catch(e){}
+  }
+  function setTheme(id){
+    applyTheme(id); saveTheme();
+    if(state.storeOpen) renderStore();
+  }
+  function setLang(l){
+    if(l === state.lang) return;
+    state.lang = l; saveLang();
+    document.documentElement.lang = l;
+    applyStatic();
+    renderAll();
+  }
+
+  function renderSettings(){
+    const scr = $("#screen-settings");
+    const keep = scr.scrollTop;
+    scr.replaceChildren(h("div", { class:"settings" },
+      h("section", { class:"set-sec" },
+        h("h3", { text:T("language") }),
+        h("div", { class:"seg" },
+          h("button", { type:"button", "aria-pressed":String(state.lang === "es"), onclick:() => setLang("es"), text:"Español" }),
+          h("button", { type:"button", "aria-pressed":String(state.lang === "en"), onclick:() => setLang("en"), text:"English" })
+        )
+      ),
+      h("section", { class:"set-sec" },
+        h("h3", { text:T("play") }),
+        h("div", { class:"party-row" },
+          h("div", { class:"txt" }, h("b", { text:T("partyMode") }), h("small", { text:T("partyHint") })),
+          h("button", { type:"button", class:"switch", role:"switch", "aria-checked":String(state.party), "aria-label":T("partyMode"),
+            onclick:() => { state.party = !state.party; saveParty(); renderSettings(); } })
+        )
+      ),
+      h("section", { class:"set-sec" },
+        h("h3", { text:T("help") }),
+        h("div", { class:"set-row" },
+          h("button", { type:"button", class:"btn", onclick:startTour }, icon("book", "sm"), T("tourReplay")),
+          h("small", { class:"set-note", text:T("tourReplayHint") })
+        )
+      ),
+      h("section", { class:"set-sec" },
+        h("h3", { text:T("data") }),
+        h("div", { class:"set-row" },
+          h("button", { type:"button", class:"btn", onclick:() => confirmSheet(T("confirmClearFavsTitle"), T("confirmIrreversible"), T("deleteBtn"), () => { state.favs.clear(); saveFavs(); state.listDirty = true; }, true), text:T("clearFavs") }),
+          h("button", { type:"button", class:"btn", onclick:() => confirmSheet(T("confirmClearRulesTitle"), T("confirmIrreversible"), T("deleteBtn"), () => { state.rules = {}; saveRules(); }, true), text:T("clearRules") })
+        )
+      ),
+      h("p", { class:"about" }, h("b", { text:T("about", { v:VERSION }) }), h("br"), T("aboutBody"))
+    ));
+    scr.scrollTop = keep;
+  }
+
+  // ---------------------------------------------------------------
+  // TUTORIAL DE PRIMER USO
+  // ---------------------------------------------------------------
+  // Cada paso resalta un elemento real de la pantalla y muestra un cuadro con una explicación corta.
+  // Textos: tour<Id>T (título) y tour<Id>B (cuerpo) en strings.js.
+  //   screen: pantalla en la que debe estar la app (el tutorial cambia de pestaña solo)
+  //   sel:    selector(es) del elemento a resaltar; si hay varios se resalta el conjunto
+  //   legend: lista de [icono, nombre, descripción] para explicar varios botones a la vez
+  //   hero / cue: bienvenida con logo / pista animada de "deslizar"
+  const TOUR_KEY = "onedeck_tour";
+  const TOUR_STEPS = [
+    { id:"welcome",  screen:"deck", hero:true },
+    { id:"card",     screen:"deck", sel:"#deckArea .dcard", cue:true },
+    { id:"rules",    screen:"deck", sel:"#deckArea .face.front .card-actions .btn" },
+    { id:"nav",      screen:"deck", sel:"#deckArea .deck-nav" },
+    { id:"filters",  screen:"deck", sel:"#filters .f-head" },
+    { id:"tabs",     screen:"deck", sel:"#tabbar", legend:[["deck","navDeck","tourLegDeck"], ["games","navGames","tourLegGames"], ["score","navScore","tourLegScore"], ["sliders","navSettings","tourLegSettings"]] },
+    { id:"score",    screen:"score", sel:".sscroll-wrap" },
+    { id:"addround", screen:"score", sel:".s-actions .btn.primary" },
+    { id:"winner",   screen:"score", sel:".s-opts, .sbanner" },
+    { id:"more",     screen:"score", sel:".s-actions .btn:not(.primary)", legend:[[null,"addPlayerShort","tourLegAdd"], [null,"newGame","tourLegNew"], [null,"dealer","tourLegDealer"], [null,"resetScore","tourLegReset"]] },
+    { id:"store",    screen:"score", sel:"#storeBtn" },
+    { id:"logo",     screen:"score", sel:"#logoBtn" }
+  ];
+  const tour = { on:false, i:0, focusBack:null, saved:null };
+
+  // Marcador de ejemplo: solo vive en memoria mientras dura el tutorial; los datos reales no se tocan.
+  function demoScore(){
+    return { players:[{ name:"Ana" }, { name:"Luis" }, { name:"Marta" }, { name:"Pedro" }],
+      rounds:[[12, 5, 18, 9], [7, 14, 3, 11], [20, 0, 9, 6]], mode:"low", target:100, dealer:1 };
+  }
+  // Lleva la app a la pantalla que pide el paso (con el marcador de ejemplo si es Marcador).
+  function tourScreen(step){
+    const want = step.screen || state.tab;
+    if(want === "score"){ if(!tour.saved){ tour.saved = state.score; state.score = demoScore(); } }
+    else if(tour.saved){ state.score = tour.saved; tour.saved = null; }
+    if(state.tab !== want) setTab(want);
+  }
+  function logoSvg(cls){
+    const s = document.createElementNS(SVGNS, "svg");
+    s.setAttribute("class", cls); s.setAttribute("viewBox", "0 0 32 32"); s.setAttribute("aria-hidden", "true");
+    const u = document.createElementNS(SVGNS, "use"); u.setAttribute("href", "#i-logo"); s.appendChild(u);
+    return s;
+  }
+
+  function startTour(){
+    if(tour.on) return;
+    closeSheet(); closeStore(); closeDetail();
+    state.deck.flipped = false;
+    if(state.tab !== "deck") setTab("deck");
+    if(!deckList().length) clearFilters(); else renderDeck();   // el tutorial necesita ver una ficha
+    tour.on = true; tour.i = 0; tour.focusBack = document.activeElement;
+    const root = $("#tourRoot");
+    root.replaceChildren(
+      h("div", { class:"tour-block" }),
+      h("div", { class:"tour-spot", hidden:true }),
+      h("div", { class:"tour-pop", role:"dialog", "aria-modal":"true", "aria-labelledby":"tourTitle", "aria-describedby":"tourBody", tabindex:"-1" })
+    );
+    root.hidden = false;
+    renderTour();
+  }
+  function endTour(){
+    if(!tour.on) return false;
+    tour.on = false;
+    LS.set(TOUR_KEY, "1");
+    if(tour.saved){ state.score = tour.saved; tour.saved = null; }      // se devuelve el marcador real
+    const root = $("#tourRoot"); root.hidden = true; root.replaceChildren();
+    $("#screen-score").scrollTop = 0;
+    if(state.tab !== "deck") setTab("deck");                              // se termina en el Mazo
+    try{ if(tour.focusBack && tour.focusBack.focus) tour.focusBack.focus({ preventScroll:true }); }catch(e){}
+    tour.focusBack = null;
+    return true;
+  }
+  function tourGo(d){
+    const n = Math.max(0, Math.min(TOUR_STEPS.length - 1, tour.i + d));
+    if(n === tour.i) return;
+    tour.i = n; renderTour();
+  }
+  function renderTour(){
+    const step = TOUR_STEPS[tour.i], n = TOUR_STEPS.length, first = tour.i === 0, last = tour.i === n - 1;
+    const cap = step.id.charAt(0).toUpperCase() + step.id.slice(1);
+    tourScreen(step);
+    const pop = $("#tourRoot .tour-pop");
+    pop.classList.toggle("hero", !!step.hero);
+    const bodyText = T("tour" + cap + "B");
+    const kids = [
+      step.hero ? logoSvg("logo tour-logo") : null,
+      h("div", { class:"tour-count", text:T("tourStep", { i:tour.i + 1, n:n }) }),
+      h("h2", { class:"tour-title", id:"tourTitle", text:T("tour" + cap + "T") }),
+      bodyText ? h("p", { class:"tour-body", id:"tourBody", text:bodyText }) : null,
+      step.legend ? h("ul", { class:"tour-legend" }, step.legend.map(it =>
+        h("li", {}, it[0] ? icon(it[0]) : h("i", { class:"lg-dot" }),
+          h("div", {}, h("b", { text:T(it[1]) }), h("span", { text:T(it[2]) })))
+      )) : null,
+      step.cue ? h("div", { class:"tour-cue", "aria-hidden":"true" },
+        h("span", { class:"cue-end" }, icon("back", "sm"), T("tourCueBack")),
+        h("span", { class:"cue-dot" }),
+        h("span", { class:"cue-end" }, T("tourCueNext"), icon("chev-r", "sm"))) : null,
+      h("div", { class:"tour-bar", "aria-hidden":"true" }, h("i", { style:"width:" + Math.round((tour.i + 1) / n * 100) + "%" })),
+      h("div", { class:"tour-actions" },
+        last ? null : h("button", { type:"button", class:"btn text tour-skip", "aria-label":T("tourSkipAria"), onclick:endTour, text:T("tourSkip") }),
+        h("span", { class:"grow" }),
+        first ? null : h("button", { type:"button", class:"btn", onclick:() => tourGo(-1), text:T("tourBack") }),
+        h("button", { type:"button", class:"btn primary", onclick:() => last ? endTour() : tourGo(1), text:first ? T("tourStart") : (last ? T("tourFinish") : T("tourNext")) })
+      )
+    ].filter(Boolean);                       // replaceChildren(null) escribiría la palabra "null"
+    pop.replaceChildren(...kids);
+    placeTour();
+    const go = pop.querySelector(".btn.primary"); if(go) go.focus({ preventScroll:true });
+    // La pantalla puede estar todavía dibujándose o animándose: se vuelve a medir.
+    setTimeout(placeTour, 120); setTimeout(placeTour, 420);
+  }
+
+  function tourTargets(step){
+    return step.sel ? $$(step.sel).filter(e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; }) : [];
+  }
+  function unionRect(els){
+    let l = 1e9, t = 1e9, r = -1e9, b = -1e9;
+    els.forEach(e => { const q = e.getBoundingClientRect(); l = Math.min(l, q.left); t = Math.min(t, q.top); r = Math.max(r, q.right); b = Math.max(b, q.bottom); });
+    return { left:l, top:t, right:r, bottom:b, width:r - l, height:b - t };
+  }
+  // Si el elemento queda fuera de la zona visible de su pantalla (pantallas pequeñas), se desplaza hasta verlo.
+  function tourReveal(els){
+    const sc = els[0].closest(".screen");
+    if(!sc || sc.scrollHeight <= sc.clientHeight + 1) return;
+    const sr = sc.getBoundingClientRect(), u = unionRect(els), P = 12;
+    if(u.bottom > sr.bottom - P) sc.scrollTop += u.bottom - (sr.bottom - P);
+    else if(u.top < sr.top + P) sc.scrollTop -= (sr.top + P) - u.top;
+  }
+  // Si el cuadro no cabe ni debajo ni encima del elemento, se desplaza la pantalla para hacerle sitio.
+  function tourMakeRoom(els, need, vh){
+    const sc = els[0].closest(".screen");
+    if(!sc) return;
+    const sr = sc.getBoundingClientRect();
+    let r = unionRect(els);
+    const midHigh = r.top + r.height / 2 < vh * 0.55;
+    const tryDown = () => {            // contenido hacia arriba -> sitio debajo
+      const want = r.bottom + need - vh, room = r.top - (sr.top + 6), max = sc.scrollHeight - sc.clientHeight - sc.scrollTop;
+      const m = Math.min(want, room, max); if(m > 0) sc.scrollTop += m;
+    };
+    const tryUp = () => {              // contenido hacia abajo -> sitio encima
+      const want = need - r.top, room = (sr.bottom - 6) - r.bottom, max = sc.scrollTop;
+      const m = Math.min(want, room, max); if(m > 0) sc.scrollTop -= m;
+    };
+    if(midHigh) tryDown(); else tryUp();
+    r = unionRect(els);
+    if(vh - r.bottom < need && r.top < need){ if(midHigh) tryUp(); else tryDown(); }
+  }
+
+  // Coloca el foco sobre el elemento y el cuadro de texto debajo, encima o, si el elemento es enorme, abajo del todo
+  // (entonces lo resaltado se recorta para que el cuadro nunca quede encima de lo que se explica).
+  function placeTour(){
+    if(!tour.on) return;
+    const root = $("#tourRoot"), spot = $(".tour-spot", root), pop = $(".tour-pop", root);
+    if(!spot || !pop) return;
+    const step = TOUR_STEPS[tour.i];
+    const els = tourTargets(step);
+    const vw = window.innerWidth, vh = window.innerHeight, M = 12, GAP = 14, PAD = 6;
+    const pw = Math.min(344, vw - 2 * M);
+    pop.style.width = pw + "px";
+    const ph = pop.offsetHeight;
+    pop.classList.remove("above", "below");
+    root.classList.toggle("dim", !els.length);
+    if(!els.length){
+      spot.hidden = true;
+      pop.style.left = Math.round((vw - pw) / 2) + "px";
+      pop.style.top = Math.max(M, Math.round((vh - ph) / 2)) + "px";
+      return;
+    }
+    tourReveal(els);
+    const need = ph + GAP + PAD + M;
+    let r = unionRect(els);
+    if(vh - r.bottom < need && r.top < need){ tourMakeRoom(els, need, vh); r = unionRect(els); }
+    const sTop = r.top - PAD;
+    let sBottom = r.bottom + PAD;
+    const below = vh - (r.bottom + PAD) - GAP - M, above = r.top - PAD - GAP - M;
+    let top, side = "";
+    if(ph <= below && (r.top + r.height / 2 < vh * 0.55 || ph > above)){ top = r.bottom + PAD + GAP; side = "below"; }
+    else if(ph <= above){ top = r.top - PAD - GAP - ph; side = "above"; }
+    else { top = vh - ph - M; sBottom = Math.min(sBottom, top - 10); }   // elemento enorme: cuadro abajo del todo, foco recortado
+    top = Math.max(M, Math.min(top, vh - ph - M));
+    const cx = r.left + r.width / 2;
+    const left = Math.max(M, Math.min(cx - pw / 2, vw - pw - M));
+    pop.style.left = Math.round(left) + "px"; pop.style.top = Math.round(top) + "px";
+    if(side){
+      pop.classList.add(side);
+      pop.style.setProperty("--ax", Math.round(Math.max(22, Math.min(cx - left, pw - 22))) + "px");
+    }
+    spot.hidden = false;
+    spot.style.left = Math.round(r.left - PAD) + "px"; spot.style.top = Math.round(sTop) + "px";
+    spot.style.width = Math.round(r.width + 2 * PAD) + "px"; spot.style.height = Math.max(40, Math.round(sBottom - sTop)) + "px";
+    // pista de deslizar (dentro del cuadro): el dedo recorre el hueco entre "Retroceder" y "Avanzar"
+    const cue = $(".tour-cue", pop);
+    if(cue){
+      const ends = $$(".cue-end", cue);
+      if(ends.length === 2){
+        const gap = ends[1].getBoundingClientRect().left - ends[0].getBoundingClientRect().right;
+        cue.style.setProperty("--tr", Math.max(6, Math.round((gap - 44) / 2 - 4)) + "px");
+      }
+    }
+  }
+  $("#tourRoot").addEventListener("keydown", e => {
+    if(!tour.on) return;
+    if(e.key === "Escape"){ e.preventDefault(); endTour(); return; }
+    if(e.key !== "Tab") return;
+    const f = $$(".tour-pop button", $("#tourRoot")); if(!f.length) return;
+    const a = document.activeElement, i = f.indexOf(a);
+    if(e.shiftKey && i <= 0){ e.preventDefault(); f[f.length - 1].focus(); }
+    else if(!e.shiftKey && (i === f.length - 1 || i < 0)){ e.preventDefault(); f[0].focus(); }
+  });
+  window.addEventListener("resize", placeTour);
+
+  // ---------------------------------------------------------------
+  // NAVEGACIÓN
+  // ---------------------------------------------------------------
+  function setTab(tab, animate){
+    state.tab = tab;
+    ["games","deck","score","settings"].forEach(t => { $("#screen-" + t).hidden = (t !== tab); });
+    $$("#tabbar .tab").forEach(b => {
+      if(b.dataset.tab === tab) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+    });
+    if(tab === "games"){ $("#slotGames").appendChild(filtersEl); renderFilters(); renderList(); }
+    if(tab === "deck"){ $("#slotDeck").appendChild(filtersEl); renderFilters(); renderDeck(!!animate); }
+    if(tab === "score") renderScore();
+    if(tab === "settings") renderSettings();
+  }
+  // "Inicio" = el Mazo.
+  function goHome(){
+    closeSheet(); closeDetail(); closeStore();
+    state.search = ""; $("#searchInput").value = "";
+    state.deck.flipped = false;
+    setTab("deck");
+  }
+  function renderAll(){
+    setTab(state.tab);
+    if(state.detailId){
+      const id = state.detailId; state.detailId = null; openDetail(id);
+    }
+    if(state.storeOpen) renderStore();
+  }
+  function applyStatic(){
+    $$("[data-i18n]").forEach(el => { el.textContent = T(el.getAttribute("data-i18n")); });
+    $$("[data-i18n-aria]").forEach(el => { el.setAttribute("aria-label", T(el.getAttribute("data-i18n-aria"))); });
+    $$("[data-i18n-ph]").forEach(el => { el.setAttribute("placeholder", T(el.getAttribute("data-i18n-ph"))); });
+    document.title = T("appName");
+  }
+
+  // Botón "atrás" de Android (lo llama la app nativa). Devuelve true si lo manejó.
+  window.__onBack = function(){
+    if(tour.on){ endTour(); return true; }
+    if(closeSheet()) return true;
+    if(state.tab === "deck" && !state.detailId && state.deck.flipped){ state.deck.flipped = false; renderDeck(); return true; }
+    if(closeStore()) return true;
+    if(closeDetail()) return true;
+    if(state.tab === "games" && state.search){ state.search = ""; $("#searchInput").value = ""; renderList(); return true; }
+    if(state.tab !== "deck"){ setTab("deck"); return true; }
+    return false;
+  };
+
+  // ---------------------------------------------------------------
+  // ARRANQUE
+  // ---------------------------------------------------------------
+  loadAll();
+  document.documentElement.lang = state.lang;
+  applyTheme(state.theme);
+  applyStatic();
+
+  $("#logoBtn").addEventListener("click", goHome);
+  $("#storeBtn").addEventListener("click", openStore);
+  $$("#tabbar .tab").forEach(b => b.addEventListener("click", () => {
+    closeSheet(); closeStore();
+    if(state.detailId){ closeDetail(); }
+    if(b.dataset.tab === state.tab){
+      const scr = $("#screen-" + state.tab); if(scr) scr.scrollTop = 0;
+      return;
+    }
+    state.deck.flipped = false;
+    setTab(b.dataset.tab);
+  }));
+  $("#searchInput").addEventListener("input", e => { state.search = e.target.value; renderList(); });
+  $("#searchClear").addEventListener("click", () => { state.search = ""; $("#searchInput").value = ""; renderList(); $("#searchInput").focus(); });
+
+  setTab("deck");
+  if(LS.get(TOUR_KEY) !== "1") setTimeout(startTour, 650);   // primera vez: tutorial
+
+  // Precarga todas las tipografías: así cambiar de apariencia es inmediato y sin parpadeos de fuente.
+  if(document.fonts){
+    setTimeout(() => {
+      try{ Array.from(document.fonts).forEach(f => { if(f.status === "unloaded") f.load().catch(() => {}); }); }catch(e){}
+    }, 200);
+  }
+
+  // PWA: solo si se sirve por https o localhost (en la app Android no se usa).
+  if("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")){
+    window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
+  }
+
+})();
+</script>
+</body>
+</html>
